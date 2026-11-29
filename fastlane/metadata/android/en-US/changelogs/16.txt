@@ -1,0 +1,6 @@
+Fitora v2.5.0 — Rebranded Release Notes (IT Amadersomaj Inc.)
+- Rebranded application identity from GymMane to Fitora ("Fitness tracking, refined.").
+- Updated Android applicationId and package namespace to com.itamadersomajinc.fitora.
+- Introduced Fitora launcher icon, 11 themed icon variants, splash screen, and refined Obsidian + Copper/Amber theme tokens.
+- Updated Settings/About with IT Amadersomaj Inc. publisher info and GPL-3.0 attribution ("Based on GymMane by InlitX").
+- Preserved all existing features, offline/local storage, and backup/import compatibility.

@@ -1,0 +1,17 @@
+Fitora — Fitness tracking, refined.
+Published by IT Amadersomaj Inc. (Category: Health & Fitness)
+
+Fitora is a free, private, offline-first workout and fitness tracker for Android. Tap the muscles you want to train on an interactive body map, log sets with reps, weight, RPE/RIR, and rest timers, and track your strength curves and progress over time.
+
+Key features:
+• Interactive muscle body map and 500+ exercises with animations & instructions
+• Custom routines, weekly plans, supersets, progression, and deload weeks
+• Rest timer with custom sounds, voice rest cues, and live workout notifications
+• Strength curves, 1RM estimates, activity heatmap, medals, and monthly recaps
+• Body measurements, progress photo timeline, and Health Connect integration
+• Nutrition tracking (beta) for calories, macros, water, and supplements
+• Home screen widgets, Quick Settings tiles, Wear OS companion, and NFC tag launch
+• Full offline privacy: no account, no ads, no analytics, no internet permission
+• CSV, PDF, .fit, and ZIP backup export/import
+
+Based on GymMane by InlitX (GPL-3.0).
