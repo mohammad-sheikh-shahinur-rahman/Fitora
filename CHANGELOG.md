@@ -13,7 +13,7 @@ All notable changes to Fitora are documented in this file.
 
 ### Added
 - GitHub Actions release workflow triggered by `v*` tags: runs tests, builds split APKs, generates `SHA256SUMS.txt`, and publishes a GitHub Release.
-- GitHub Pages landing page under `site/` with a deploy workflow.
+- GitHub Pages landing page under `landing/` with a deploy workflow.
 - Dependabot configuration for GitHub Actions and Android Gradle dependencies.
 - Documentation: `docs/ARCHITECTURE.md`, `docs/AI_MODELS.md`, `README.bn.md`, architecture diagrams, roadmap, FAQ, and refreshed contributing guide.
 - Server tests now run in the main CI workflow.
