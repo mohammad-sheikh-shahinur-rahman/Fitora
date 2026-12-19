@@ -1422,10 +1422,10 @@ class AppLocalizationsVi extends AppLocalizations {
   String get aboutGymmane => 'Giới thiệu Fitora';
 
   @override
-  String get appTagline => 'Fitness tracking, refined.';
+  String get appTagline => 'Theo dõi tập thể dục, tinh tế.';
 
   @override
-  String get publisherLabel => 'Publisher';
+  String get publisherLabel => 'Nhà xuất bản';
 
   @override
   String get yourProfile => 'HỒ SƠ CỦA BẠN';
@@ -8694,70 +8694,76 @@ class AppLocalizationsVi extends AppLocalizations {
   String get routineGroupHint => 'Nhóm là một thư mục để sắp xếp các giáo án. Bài tập vẫn nằm trong giáo án.';
 
   @override
-  String get ramadanSuhoor => 'Suhoor';
+  String get ramadanSuhoor => 'suhoor';
 
   @override
   String get ramadanIftar => 'Iftar';
 
   @override
-  String get ramadanMode => 'Ramadan mode';
+  String get ramadanMode => 'chế độ Ramadan';
 
   @override
   String get ramadanModeHint =>
-      'Fast from suhoor to iftar every day, count your fasts and the days to make up. Breakfast and dinner become Suhoor and Iftar.';
+      'Nhịn ăn từ suhoor đến iftar mỗi ngày, đếm số lần nhịn ăn của bạn và số ngày nhịn ăn bù. Bữa sáng và bữa tối trở thành Suhoor và Iftar.';
 
   @override
-  String get ramadanTimesHint => 'Use your city\'s times and adjust them every few days.';
+  String get ramadanTimesHint =>
+      'Sử dụng thời gian của thành phố của bạn và điều chỉnh chúng vài ngày một lần.';
 
   @override
   String ramadanDay(int n) {
-    return 'Ramadan · day $n';
+    return 'Tháng Ramadan · ngày $n';
   }
 
   @override
-  String get ramadanUntilIftar => 'Until iftar';
+  String get ramadanUntilIftar => 'cho đến iftar';
 
   @override
-  String get ramadanEatWindow => 'You can eat';
+  String get ramadanEatWindow => 'Bạn có thể ăn';
 
   @override
   String ramadanIftarAt(String time) {
-    return 'Iftar at $time';
+    return 'Iftar tại $time';
   }
 
   @override
   String ramadanSuhoorUntil(String time) {
-    return 'Suhoor until $time';
+    return 'Suhoor cho đến $time';
   }
 
   @override
-  String get ramadanSkippedToday => 'Not fasting today';
+  String get ramadanSkippedToday => 'Hôm nay không nhịn ăn';
 
   @override
-  String get ramadanSkippedHint => 'It counts as a day to make up';
+  String get ramadanSkippedHint => 'Tính là một ngày để bù đắp';
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ngày nhịn ăn',
+      one: '1 ngày nhịn ăn',
+    );
     return '$_temp0';
   }
 
   @override
   String ramadanOwed(int n) {
-    return '$n to make up';
+    return '$n ngày cần bù';
   }
 
   @override
-  String get ramadanSkip => 'Not fasting today';
+  String get ramadanSkip => 'Hôm nay không nhịn ăn';
 
   @override
-  String get ramadanSkipUndo => 'Fasting today';
+  String get ramadanSkipUndo => 'Nhịn ăn hôm nay';
 
   @override
-  String get ramadanRestart => 'Start a new Ramadan';
+  String get ramadanRestart => 'Bắt đầu một tháng Ramadan mới';
 
   @override
-  String get ramadanRestartBody => 'Your fasts and days to make up go back to zero.';
+  String get ramadanRestartBody => 'Việc nhịn ăn và số ngày bù lại của bạn sẽ trở về số 0.';
 
   @override
   String get trendFullView => 'Xem đầy đủ';
@@ -8937,137 +8943,140 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get suppProgressTitle => 'Supplement streak';
+  String get suppProgressTitle => 'Chuỗi bổ sung';
 
   @override
-  String get suppProgressAll => 'All supplements';
+  String get suppProgressAll => 'Tất cả các chất bổ sung';
 
   @override
-  String get suppStreakNow => 'Streak';
+  String get suppStreakNow => 'Chuỗi hiện tại';
 
   @override
-  String get suppStreakBest => 'Best streak';
+  String get suppStreakBest => 'Chuỗi tốt nhất';
 
   @override
-  String get suppThisMonth => 'This month';
+  String get suppThisMonth => 'Tháng này';
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n ngày', one: '1 ngày');
     return '$_temp0';
   }
 
   @override
-  String get suppLegendAll => 'All taken';
+  String get suppLegendAll => 'Đã dùng hết';
 
   @override
-  String get suppLegendSome => 'Some';
+  String get suppLegendSome => 'Một phần';
 
   @override
-  String get suppLegendNone => 'Missed';
+  String get suppLegendNone => 'Chưa dùng';
 
   @override
-  String get suppEachOne => 'Each one, last 30 days';
+  String get suppEachOne => 'Từng loại, 30 ngày qua';
 
   @override
-  String get suppSince => 'Taking it since';
+  String get suppSince => 'Dùng từ';
 
   @override
-  String get suppTotalTakes => 'Times taken';
+  String get suppTotalTakes => 'Số lần dùng';
 
   @override
-  String get suppLast30 => 'Last 30 days';
+  String get suppLast30 => '30 ngày qua';
 
   @override
-  String get suppNotDueYet => 'Nothing due yet';
+  String get suppNotDueYet => 'Chưa đến lượt';
 
   @override
-  String get scanRow => 'Scan a barcode';
+  String get scanRow => 'Quét mã vạch';
 
   @override
-  String get scanRowHint => 'With GymMane Scanner';
+  String get scanRowHint => 'Với máy quét GymMane';
 
   @override
   String get scannerTitle => 'GymMane Scanner';
 
   @override
-  String get scannerKicker => 'Community app · not part of Fitora';
+  String get scannerKicker => 'Ứng dụng cộng đồng · không thuộc Fitora';
 
   @override
-  String get scannerBody => 'Scan a barcode and it sends you the food, ready to check.';
+  String get scannerBody => 'Quét mã vạch để nhận dữ liệu thực phẩm, sẵn sàng để kiểm tra.';
 
   @override
-  String get scannerBody2 => 'It looks products up online, so it lives in its own app.';
+  String get scannerBody2 => 'Ứng dụng tìm sản phẩm trực tuyến nên được tách thành ứng dụng riêng.';
 
   @override
-  String get scannerGet => 'Get GymMane Scanner';
+  String get scannerGet => 'Nhận máy quét GymMane';
 
   @override
-  String get aiCoachTitle => 'Fitora AI Coach';
+  String get aiCoachTitle => 'Huấn luyện viên AI Fitora';
 
   @override
-  String get aiCoachGenerating => 'Generating...';
+  String get aiCoachGenerating => 'Đang tạo...';
 
   @override
-  String get aiCoachReady => 'Offline AI Ready';
+  String get aiCoachReady => 'AI ngoại tuyến đã sẵn sàng';
 
   @override
-  String get aiCoachModelManager => 'Model Manager';
+  String get aiCoachModelManager => 'Người quản lý người mẫu';
 
   @override
   String aiCoachDownloadingModel(int pct) {
-    return 'Downloading AI Model ($pct%)';
+    return 'Đang tải xuống mô hình AI ($pct%)';
   }
 
   @override
-  String get aiCoachHint => 'Ask about workouts, form, or tips...';
+  String get aiCoachHint => 'Hỏi về bài tập, hình thức hoặc mẹo...';
 
   @override
-  String get aiCoachEmptyTitle => 'Your Offline AI Fitness Coach';
+  String get aiCoachEmptyTitle => 'Huấn luyện viên thể hình AI ngoại tuyến của bạn';
 
   @override
-  String get aiCoachEmptyBody => '100% offline intelligence. Your workout data stays private on your device.';
+  String get aiCoachEmptyBody =>
+      'Thông minh ngoại tuyến 100%. Dữ liệu tập luyện của bạn được giữ kín trên thiết bị của bạn.';
 
   @override
-  String get aiCoachModelDownload => 'AI Model Manager & Download';
+  String get aiCoachModelDownload => 'Trình quản lý và tải xuống mô hình AI';
 
   @override
-  String get aiCoachSuggestion1 => 'Analyze my recent workout progress';
+  String get aiCoachSuggestion1 => 'Phân tích tiến độ tập luyện gần đây của tôi';
 
   @override
-  String get aiCoachSuggestion2 => 'What are the best alternatives to squats?';
+  String get aiCoachSuggestion2 => 'Các lựa chọn thay thế tốt nhất cho squats là gì?';
 
   @override
-  String get aiCoachSuggestion3 => 'How to improve bicep curl technique?';
+  String get aiCoachSuggestion3 => 'Làm thế nào để cải thiện kỹ thuật uốn cong bắp tay?';
 
   @override
-  String get aiCoachSuggestion4 => 'Give me optimal recovery advice';
+  String get aiCoachSuggestion4 => 'Cho tôi lời khuyên phục hồi tối ưu';
 
   @override
-  String get aiCoachSheetTitle => 'Offline AI Model Manager';
+  String get aiCoachSheetTitle => 'Trình quản lý mô hình AI ngoại tuyến';
 
   @override
   String aiCoachDeviceRam(String ram, String rec) {
-    return 'Device RAM: $ram GB (Recommended: $rec)';
+    return 'RAM thiết bị: $ram GB (Khuyến nghị: $rec)';
   }
 
   @override
-  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Lightweight · ~0.4 GB)';
+  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Nhẹ · ~0,4 GB)';
 
   @override
-  String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
+  String get aiCoachModelLightSubtitle =>
+      'Tối ưu hóa cho các thiết bị RAM thấp. Phản hồi nhanh chóng, hiệu quả.';
 
   @override
-  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Advanced · ~1 GB)';
+  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Nâng cao · ~1 GB)';
 
   @override
-  String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';
+  String get aiCoachModelAdvSubtitle =>
+      'Dành cho thiết bị có RAM 6GB trở lên. Lý luận và lập kế hoạch tập thể dục sâu hơn.';
 
   @override
-  String get aiCoachDownloading => 'Downloading...';
+  String get aiCoachDownloading => 'Đang tải xuống...';
 
   @override
   String aiCoachStartDownload(String model) {
-    return 'Start Download $model';
+    return 'Bắt đầu tải xuống $model';
   }
 }

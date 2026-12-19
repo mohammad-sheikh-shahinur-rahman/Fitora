@@ -1471,10 +1471,10 @@ class AppLocalizationsNl extends AppLocalizations {
   String get aboutGymmane => 'Over Fitora';
 
   @override
-  String get appTagline => 'Fitness tracking, refined.';
+  String get appTagline => 'Fitnesstracking, verfijnd.';
 
   @override
-  String get publisherLabel => 'Publisher';
+  String get publisherLabel => 'Uitgever';
 
   @override
   String get yourProfile => 'JE PROFIEL';
@@ -8030,70 +8030,71 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String get foodAiRow => 'Fill in with an AI';
+  String get foodAiRow => 'Vul in met AI';
 
   @override
-  String get foodAiRowHint => 'From a label, a screenshot or a link';
+  String get foodAiRowHint => 'Van een label, een screenshot of een link';
 
   @override
-  String get foodAiTitle => 'Food with AI';
+  String get foodAiTitle => 'Voedsel met behulp van AI';
 
   @override
   String get foodAiHow =>
-      'Copy the request and paste it into any chatbot together with a photo of the nutrition label, a screenshot of the product or a link to it. Then paste its answer here.';
+      'Kopieer het verzoek en plak het in een willekeurige chatbot samen met een foto van het voedingsetiket, een screenshot van het product of een link ernaartoe. Plak dan het antwoord hier.';
 
   @override
-  String get foodAiCheck => 'The form fills itself in. Check the values against the label before saving.';
+  String get foodAiCheck =>
+      'Het formulier vult zichzelf in. Controleer de waarden aan de hand van het label voordat u het opslaat.';
 
   @override
-  String get foodAiFill => 'Fill in the food';
+  String get foodAiFill => 'Vul het eten in';
 
   @override
-  String get foodAiFilled => 'Food filled in';
+  String get foodAiFilled => 'Eten ingevuld';
 
   @override
-  String get foodAiFilledHint => 'Check the values before saving';
+  String get foodAiFilledHint => 'Controleer de waarden voordat u deze opslaat';
 
   @override
-  String get fastAdd => 'Add a past fast';
+  String get fastAdd => 'Voeg een voorbije vastenperiode toe';
 
   @override
-  String get fastAddTitle => 'Add a fast';
+  String get fastAddTitle => 'Voeg een vastenperiode toe';
 
   @override
-  String get fastEditTitle => 'Edit fast';
+  String get fastEditTitle => 'Vastenperiode bewerken';
 
   @override
-  String get fastStartRow => 'Start';
+  String get fastStartRow => 'Begin';
 
   @override
-  String get fastEndRow => 'End';
+  String get fastEndRow => 'Einde';
 
   @override
-  String get fastEndedAt => 'When did you end it?';
+  String get fastEndedAt => 'Wanneer heb je er een einde aan gemaakt?';
 
   @override
   String fastLasted(String time) {
-    return 'Lasted $time';
+    return 'Duurde $time';
   }
 
   @override
-  String get fastErrFuture => 'The end can\'t be later than now';
+  String get fastErrFuture => 'Het einde kan niet later zijn dan nu';
 
   @override
-  String get fastErrOrder => 'The end has to come after the start';
+  String get fastErrOrder => 'Het einde moet na het begin komen';
 
   @override
-  String get fastErrShort => 'A fast lasts at least 10 minutes';
+  String get fastErrShort => 'Een vastenperiode duurt minimaal 10 minuten';
 
   @override
-  String get fastErrOverlap => 'It overlaps another fast';
+  String get fastErrOverlap => 'Het overlapt een andere vastenperiode';
 
   @override
-  String get fastSaved => 'Fast saved';
+  String get fastSaved => 'Vastenperiode opgeslagen';
 
   @override
-  String get fastAdjust => 'Adjust';
+  String get fastAdjust => 'Aanpassen';
 
   @override
   String get keepCounting => 'Door blijven tellen';
@@ -8374,22 +8375,22 @@ class AppLocalizationsNl extends AppLocalizations {
       'Bèta: nog niet op elk horloge getest. Werkt het niet, laat het ons weten op GitHub.';
 
   @override
-  String get mineralsTracker => 'Iron and potassium';
+  String get mineralsTracker => 'IJzer en kalium';
 
   @override
-  String get ironLabel => 'Iron';
+  String get ironLabel => 'IJzer';
 
   @override
-  String get potassiumLabel => 'Potassium';
+  String get potassiumLabel => 'Kalium';
 
   @override
   String mineralsCoverage(int known, int total) {
-    return '$known of $total foods today have iron and potassium';
+    return '$known van de $total-voedingsmiddelen bevatten tegenwoordig ijzer en kalium';
   }
 
   @override
   String get mineralsHint =>
-      'Few foods in the list come with iron and potassium, so the total only counts the ones that do. Add them to your own foods or with the AI.';
+      'Er zijn maar weinig voedingsmiddelen op de lijst die ijzer en kalium bevatten, dus het totaal telt alleen de voedingsmiddelen die dat wel doen. Voeg ze toe aan je eigen eten of met de AI.';
 
   @override
   String get qsRow => 'Tegels in Snelle instellingen';
@@ -8609,17 +8610,17 @@ class AppLocalizationsNl extends AppLocalizations {
   String get breathDone => 'Klaar';
 
   @override
-  String get mealAiNoData => 'The AI answered in words, with no data';
+  String get mealAiNoData => 'De AI antwoordde met woorden, zonder gegevens';
 
   @override
   String get mealAiNoDataHint =>
-      'Paste the whole request again. Some assistants refuse when they can’t see the photo or the meal isn’t clear: describe it in one sentence.';
+      'Plak het hele verzoek opnieuw. Sommige assistenten weigeren als ze de foto niet kunnen zien of als de maaltijd niet duidelijk is: beschrijf het in één zin.';
 
   @override
-  String get mealAiCutOff => 'The answer got cut off';
+  String get mealAiCutOff => 'Het antwoord werd afgebroken';
 
   @override
-  String get mealAiCutOffHint => 'Ask it to send the rest, or to answer with fewer foods.';
+  String get mealAiCutOffHint => 'Vraag hem om de rest te sturen, of om te antwoorden met minder voedsel.';
 
   @override
   String get recoveryGoal => 'Doel';
@@ -8879,64 +8880,64 @@ class AppLocalizationsNl extends AppLocalizations {
   String get ramadanIftar => 'Iftar';
 
   @override
-  String get ramadanMode => 'Ramadan mode';
+  String get ramadanMode => 'Ramadan-modus';
 
   @override
   String get ramadanModeHint =>
-      'Fast from suhoor to iftar every day, count your fasts and the days to make up. Breakfast and dinner become Suhoor and Iftar.';
+      'Vast elke dag van suhoor tot iftar, tel je vasten en de dagen die je moet inhalen. Ontbijt en diner worden Suhoor en Iftar.';
 
   @override
-  String get ramadanTimesHint => 'Use your city\'s times and adjust them every few days.';
+  String get ramadanTimesHint => 'Gebruik de tijden van uw stad en pas deze om de paar dagen aan.';
 
   @override
   String ramadanDay(int n) {
-    return 'Ramadan · day $n';
+    return 'Ramadan · dag $n';
   }
 
   @override
-  String get ramadanUntilIftar => 'Until iftar';
+  String get ramadanUntilIftar => 'Tot iftar';
 
   @override
-  String get ramadanEatWindow => 'You can eat';
+  String get ramadanEatWindow => 'Je kunt eten';
 
   @override
   String ramadanIftarAt(String time) {
-    return 'Iftar at $time';
+    return 'Iftar op $time';
   }
 
   @override
   String ramadanSuhoorUntil(String time) {
-    return 'Suhoor until $time';
+    return 'Suhoor tot $time';
   }
 
   @override
-  String get ramadanSkippedToday => 'Not fasting today';
+  String get ramadanSkippedToday => 'Vandaag niet vasten';
 
   @override
-  String get ramadanSkippedHint => 'It counts as a day to make up';
+  String get ramadanSkippedHint => 'Het telt als een inhaaldag';
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n vastendagen', one: '1 vastendag');
     return '$_temp0';
   }
 
   @override
   String ramadanOwed(int n) {
-    return '$n to make up';
+    return '$n in te halen';
   }
 
   @override
-  String get ramadanSkip => 'Not fasting today';
+  String get ramadanSkip => 'Vandaag niet vasten';
 
   @override
-  String get ramadanSkipUndo => 'Fasting today';
+  String get ramadanSkipUndo => 'Vandaag vasten';
 
   @override
-  String get ramadanRestart => 'Start a new Ramadan';
+  String get ramadanRestart => 'Begin een nieuwe Ramadan';
 
   @override
-  String get ramadanRestartBody => 'Your fasts and days to make up go back to zero.';
+  String get ramadanRestartBody => 'Je vastendagen en inhaaldagen gaan terug naar nul.';
 
   @override
   String get trendFullView => 'Volledige weergave';
@@ -9118,137 +9119,140 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String get suppProgressTitle => 'Supplement streak';
+  String get suppProgressTitle => 'Supplementreeks';
 
   @override
-  String get suppProgressAll => 'All supplements';
+  String get suppProgressAll => 'Alle supplementen';
 
   @override
-  String get suppStreakNow => 'Streak';
+  String get suppStreakNow => 'Huidige reeks';
 
   @override
-  String get suppStreakBest => 'Best streak';
+  String get suppStreakBest => 'Beste reeks';
 
   @override
-  String get suppThisMonth => 'This month';
+  String get suppThisMonth => 'Deze maand';
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n dagen', one: '1 dag');
     return '$_temp0';
   }
 
   @override
-  String get suppLegendAll => 'All taken';
+  String get suppLegendAll => 'Alles genomen';
 
   @override
-  String get suppLegendSome => 'Some';
+  String get suppLegendSome => 'Deels';
 
   @override
-  String get suppLegendNone => 'Missed';
+  String get suppLegendNone => 'Gemist';
 
   @override
-  String get suppEachOne => 'Each one, last 30 days';
+  String get suppEachOne => 'Elk supplement, laatste 30 dagen';
 
   @override
-  String get suppSince => 'Taking it since';
+  String get suppSince => 'Gebruik sinds';
 
   @override
-  String get suppTotalTakes => 'Times taken';
+  String get suppTotalTakes => 'Aantal innames';
 
   @override
-  String get suppLast30 => 'Last 30 days';
+  String get suppLast30 => 'Laatste 30 dagen';
 
   @override
-  String get suppNotDueYet => 'Nothing due yet';
+  String get suppNotDueYet => 'Nog niets gepland';
 
   @override
-  String get scanRow => 'Scan a barcode';
+  String get scanRow => 'Scan een streepjescode';
 
   @override
-  String get scanRowHint => 'With GymMane Scanner';
+  String get scanRowHint => 'Met GymMane-scanner';
 
   @override
   String get scannerTitle => 'GymMane Scanner';
 
   @override
-  String get scannerKicker => 'Community app · not part of Fitora';
+  String get scannerKicker => 'Community-app · geen onderdeel van Fitora';
 
   @override
-  String get scannerBody => 'Scan a barcode and it sends you the food, ready to check.';
+  String get scannerBody => 'Scan een streepjescode en u ontvangt het eten, klaar om te controleren.';
 
   @override
-  String get scannerBody2 => 'It looks products up online, so it lives in its own app.';
+  String get scannerBody2 => 'Het zoekt producten online op en is daarom een aparte app.';
 
   @override
-  String get scannerGet => 'Get GymMane Scanner';
+  String get scannerGet => 'Koop een GymMane-scanner';
 
   @override
-  String get aiCoachTitle => 'Fitora AI Coach';
+  String get aiCoachTitle => 'Fitora AI-coach';
 
   @override
-  String get aiCoachGenerating => 'Generating...';
+  String get aiCoachGenerating => 'Genereren...';
 
   @override
-  String get aiCoachReady => 'Offline AI Ready';
+  String get aiCoachReady => 'Offline AI gereed';
 
   @override
-  String get aiCoachModelManager => 'Model Manager';
+  String get aiCoachModelManager => 'Modelmanager';
 
   @override
   String aiCoachDownloadingModel(int pct) {
-    return 'Downloading AI Model ($pct%)';
+    return 'AI-model downloaden ($pct%)';
   }
 
   @override
-  String get aiCoachHint => 'Ask about workouts, form, or tips...';
+  String get aiCoachHint => 'Vraag naar trainingen, vorm of tips...';
 
   @override
-  String get aiCoachEmptyTitle => 'Your Offline AI Fitness Coach';
+  String get aiCoachEmptyTitle => 'Uw offline AI-fitnesscoach';
 
   @override
-  String get aiCoachEmptyBody => '100% offline intelligence. Your workout data stays private on your device.';
+  String get aiCoachEmptyBody =>
+      '100% offline intelligentie. Uw trainingsgegevens blijven privé op uw apparaat.';
 
   @override
-  String get aiCoachModelDownload => 'AI Model Manager & Download';
+  String get aiCoachModelDownload => 'AI-modelbeheer en downloaden';
 
   @override
-  String get aiCoachSuggestion1 => 'Analyze my recent workout progress';
+  String get aiCoachSuggestion1 => 'Analyseer mijn recente trainingsvoortgang';
 
   @override
-  String get aiCoachSuggestion2 => 'What are the best alternatives to squats?';
+  String get aiCoachSuggestion2 => 'Wat zijn de beste alternatieven voor squats?';
 
   @override
-  String get aiCoachSuggestion3 => 'How to improve bicep curl technique?';
+  String get aiCoachSuggestion3 => 'Hoe de biceps curl-techniek verbeteren?';
 
   @override
-  String get aiCoachSuggestion4 => 'Give me optimal recovery advice';
+  String get aiCoachSuggestion4 => 'Geef mij een optimaal hersteladvies';
 
   @override
-  String get aiCoachSheetTitle => 'Offline AI Model Manager';
+  String get aiCoachSheetTitle => 'Offline AI-modelbeheer';
 
   @override
   String aiCoachDeviceRam(String ram, String rec) {
-    return 'Device RAM: $ram GB (Recommended: $rec)';
+    return 'Apparaat-RAM: $ram GB (aanbevolen: $rec)';
   }
 
   @override
-  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Lightweight · ~0.4 GB)';
+  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (lichtgewicht · ~0,4 GB)';
 
   @override
-  String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
+  String get aiCoachModelLightSubtitle =>
+      'Geoptimaliseerd voor apparaten met weinig RAM. Snelle, efficiënte reacties.';
 
   @override
-  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Advanced · ~1 GB)';
+  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (geavanceerd · ~1 GB)';
 
   @override
-  String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';
+  String get aiCoachModelAdvSubtitle =>
+      'Voor apparaten met meer dan 6 GB RAM. Dieper fitnessredeneren en plannen.';
 
   @override
-  String get aiCoachDownloading => 'Downloading...';
+  String get aiCoachDownloading => 'Downloaden...';
 
   @override
   String aiCoachStartDownload(String model) {
-    return 'Start Download $model';
+    return 'Start het downloaden van $model';
   }
 }

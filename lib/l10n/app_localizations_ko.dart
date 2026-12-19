@@ -1431,10 +1431,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get aboutGymmane => 'Fitora 정보';
 
   @override
-  String get appTagline => 'Fitness tracking, refined.';
+  String get appTagline => '피트니스 추적이 개선되었습니다.';
 
   @override
-  String get publisherLabel => 'Publisher';
+  String get publisherLabel => '출판사';
 
   @override
   String get yourProfile => '내 프로필';
@@ -7227,7 +7227,7 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get voiceAnd => '';
+  String get voiceAnd => '및';
 
   @override
   String get repRecordsTitle => '반복 횟수별 최고 무게';
@@ -7744,70 +7744,69 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get foodAiRow => 'Fill in with an AI';
+  String get foodAiRow => 'AI로 채워라';
 
   @override
-  String get foodAiRowHint => 'From a label, a screenshot or a link';
+  String get foodAiRowHint => '라벨, 스크린샷 또는 링크에서';
 
   @override
-  String get foodAiTitle => 'Food with AI';
+  String get foodAiTitle => 'AI를 활용한 음식';
 
   @override
-  String get foodAiHow =>
-      'Copy the request and paste it into any chatbot together with a photo of the nutrition label, a screenshot of the product or a link to it. Then paste its answer here.';
+  String get foodAiHow => '요청을 복사하여 영양 라벨 사진, 제품 스크린샷 또는 링크와 함께 챗봇에 붙여넣으세요. 그런 다음 여기에 답변을 붙여넣으세요.';
 
   @override
-  String get foodAiCheck => 'The form fills itself in. Check the values against the label before saving.';
+  String get foodAiCheck => '양식이 자동으로 채워집니다. 저장하기 전에 레이블과 비교하여 값을 확인하세요.';
 
   @override
-  String get foodAiFill => 'Fill in the food';
+  String get foodAiFill => '음식을 채우세요';
 
   @override
-  String get foodAiFilled => 'Food filled in';
+  String get foodAiFilled => '채워진 음식';
 
   @override
-  String get foodAiFilledHint => 'Check the values before saving';
+  String get foodAiFilledHint => '저장하기 전에 값을 확인하세요.';
 
   @override
-  String get fastAdd => 'Add a past fast';
+  String get fastAdd => '과거 단식 기간 추가';
 
   @override
-  String get fastAddTitle => 'Add a fast';
+  String get fastAddTitle => '단식 기간 추가';
 
   @override
-  String get fastEditTitle => 'Edit fast';
+  String get fastEditTitle => '단식 기간 편집';
 
   @override
-  String get fastStartRow => 'Start';
+  String get fastStartRow => '시작';
 
   @override
-  String get fastEndRow => 'End';
+  String get fastEndRow => '끝';
 
   @override
-  String get fastEndedAt => 'When did you end it?';
+  String get fastEndedAt => '언제 끝냈나요?';
 
   @override
   String fastLasted(String time) {
-    return 'Lasted $time';
+    return '지속된 $time';
   }
 
   @override
-  String get fastErrFuture => 'The end can\'t be later than now';
+  String get fastErrFuture => '끝은 지금보다 늦을 수 없다';
 
   @override
-  String get fastErrOrder => 'The end has to come after the start';
+  String get fastErrOrder => '끝은 시작 뒤에 와야 한다';
 
   @override
-  String get fastErrShort => 'A fast lasts at least 10 minutes';
+  String get fastErrShort => '단식 기간은 최소 10분 이상 지속됩니다.';
 
   @override
-  String get fastErrOverlap => 'It overlaps another fast';
+  String get fastErrOverlap => '또 다른 단식 기간과 겹칩니다.';
 
   @override
-  String get fastSaved => 'Fast saved';
+  String get fastSaved => '단식기간이 저장되었습니다';
 
   @override
-  String get fastAdjust => 'Adjust';
+  String get fastAdjust => '조정하다';
 
   @override
   String get keepCounting => '계속 세기';
@@ -8083,22 +8082,22 @@ class AppLocalizationsKo extends AppLocalizations {
   String get watchTip => '베타: 아직 모든 워치에서 시험하지 않았어요. 안 되면 GitHub에 알려 주세요.';
 
   @override
-  String get mineralsTracker => 'Iron and potassium';
+  String get mineralsTracker => '철분과 칼륨';
 
   @override
-  String get ironLabel => 'Iron';
+  String get ironLabel => '철분';
 
   @override
-  String get potassiumLabel => 'Potassium';
+  String get potassiumLabel => '칼륨';
 
   @override
   String mineralsCoverage(int known, int total) {
-    return '$known of $total foods today have iron and potassium';
+    return '오늘날 $total 식품 중 $known에는 철분과 칼륨이 함유되어 있습니다.';
   }
 
   @override
   String get mineralsHint =>
-      'Few foods in the list come with iron and potassium, so the total only counts the ones that do. Add them to your own foods or with the AI.';
+      '목록에 있는 음식에는 철분과 칼륨이 포함되어 있으므로 총계에는 철분과 칼륨이 포함된 음식만 포함됩니다. 자신의 음식에 추가하거나 AI를 사용하여 추가하세요.';
 
   @override
   String get qsRow => '빠른 설정 타일';
@@ -8315,17 +8314,16 @@ class AppLocalizationsKo extends AppLocalizations {
   String get breathDone => '완료';
 
   @override
-  String get mealAiNoData => 'The AI answered in words, with no data';
+  String get mealAiNoData => 'AI는 데이터 없이 말로 대답했다.';
 
   @override
-  String get mealAiNoDataHint =>
-      'Paste the whole request again. Some assistants refuse when they can’t see the photo or the meal isn’t clear: describe it in one sentence.';
+  String get mealAiNoDataHint => '전체 요청을 다시 붙여넣으세요. 일부 조수는 사진이 보이지 않거나 식사 내용이 명확하지 않을 때 거절합니다. 한 문장으로 설명하세요.';
 
   @override
-  String get mealAiCutOff => 'The answer got cut off';
+  String get mealAiCutOff => '답변이 잘렸네요';
 
   @override
-  String get mealAiCutOffHint => 'Ask it to send the rest, or to answer with fewer foods.';
+  String get mealAiCutOffHint => '나머지를 보내달라고 요청하거나 더 적은 음식으로 응답하도록 요청하세요.';
 
   @override
   String get recoveryGoal => '목표';
@@ -8575,70 +8573,69 @@ class AppLocalizationsKo extends AppLocalizations {
   String get routineGroupHint => '그룹은 루틴을 정리하는 폴더예요. 운동은 루틴에 그대로 있어요.';
 
   @override
-  String get ramadanSuhoor => 'Suhoor';
+  String get ramadanSuhoor => '수후르';
 
   @override
-  String get ramadanIftar => 'Iftar';
+  String get ramadanIftar => '이프타르';
 
   @override
-  String get ramadanMode => 'Ramadan mode';
+  String get ramadanMode => '라마단 모드';
 
   @override
-  String get ramadanModeHint =>
-      'Fast from suhoor to iftar every day, count your fasts and the days to make up. Breakfast and dinner become Suhoor and Iftar.';
+  String get ramadanModeHint => '매일 수후르부터 이프타르까지 단식하고, 단식한 횟수와 보충할 날짜를 세어보세요. 아침과 저녁은 Suhoor와 Iftar가 됩니다.';
 
   @override
-  String get ramadanTimesHint => 'Use your city\'s times and adjust them every few days.';
+  String get ramadanTimesHint => '도시의 시간을 활용하고 며칠마다 조정하세요.';
 
   @override
   String ramadanDay(int n) {
-    return 'Ramadan · day $n';
+    return '라마단·일 $n';
   }
 
   @override
-  String get ramadanUntilIftar => 'Until iftar';
+  String get ramadanUntilIftar => '이프타르까지';
 
   @override
-  String get ramadanEatWindow => 'You can eat';
+  String get ramadanEatWindow => '먹을 수 있음';
 
   @override
   String ramadanIftarAt(String time) {
-    return 'Iftar at $time';
+    return '$time의 이프타르';
   }
 
   @override
   String ramadanSuhoorUntil(String time) {
-    return 'Suhoor until $time';
+    return '$time까지 수후르';
   }
 
   @override
-  String get ramadanSkippedToday => 'Not fasting today';
+  String get ramadanSkippedToday => '오늘은 금식하지 않아요';
 
   @override
-  String get ramadanSkippedHint => 'It counts as a day to make up';
+  String get ramadanSkippedHint => '화해하는 날로 간주됩니다.';
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n 단식일', one: '1일 금식일');
     return '$_temp0';
   }
 
   @override
   String ramadanOwed(int n) {
-    return '$n to make up';
+    return '대신할 날 $n일';
   }
 
   @override
-  String get ramadanSkip => 'Not fasting today';
+  String get ramadanSkip => '오늘은 금식하지 않아요';
 
   @override
-  String get ramadanSkipUndo => 'Fasting today';
+  String get ramadanSkipUndo => '오늘 단식';
 
   @override
-  String get ramadanRestart => 'Start a new Ramadan';
+  String get ramadanRestart => '새로운 라마단을 시작하세요';
 
   @override
-  String get ramadanRestartBody => 'Your fasts and days to make up go back to zero.';
+  String get ramadanRestartBody => '단식과 보충일은 0으로 돌아갑니다.';
 
   @override
   String get trendFullView => '전체 보기';
@@ -8817,137 +8814,137 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get suppProgressTitle => 'Supplement streak';
+  String get suppProgressTitle => '보충제 연속 기록';
 
   @override
-  String get suppProgressAll => 'All supplements';
+  String get suppProgressAll => '모든 보충제';
 
   @override
-  String get suppStreakNow => 'Streak';
+  String get suppStreakNow => '현재 연속';
 
   @override
-  String get suppStreakBest => 'Best streak';
+  String get suppStreakBest => '최고 연속';
 
   @override
-  String get suppThisMonth => 'This month';
+  String get suppThisMonth => '이번 달';
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일', one: '1일');
     return '$_temp0';
   }
 
   @override
-  String get suppLegendAll => 'All taken';
+  String get suppLegendAll => '모두 복용';
 
   @override
-  String get suppLegendSome => 'Some';
+  String get suppLegendSome => '일부';
 
   @override
-  String get suppLegendNone => 'Missed';
+  String get suppLegendNone => '미복용';
 
   @override
-  String get suppEachOne => 'Each one, last 30 days';
+  String get suppEachOne => '개별 보충제, 최근 30일';
 
   @override
-  String get suppSince => 'Taking it since';
+  String get suppSince => '복용 시작';
 
   @override
-  String get suppTotalTakes => 'Times taken';
+  String get suppTotalTakes => '복용 횟수';
 
   @override
-  String get suppLast30 => 'Last 30 days';
+  String get suppLast30 => '지난 30일';
 
   @override
-  String get suppNotDueYet => 'Nothing due yet';
+  String get suppNotDueYet => '아직 복용할 차례가 없습니다';
 
   @override
-  String get scanRow => 'Scan a barcode';
+  String get scanRow => '바코드 스캔';
 
   @override
-  String get scanRowHint => 'With GymMane Scanner';
+  String get scanRowHint => 'GymMane 스캐너 사용';
 
   @override
   String get scannerTitle => 'GymMane Scanner';
 
   @override
-  String get scannerKicker => 'Community app · not part of Fitora';
+  String get scannerKicker => '커뮤니티 앱 · Fitora의 일부가 아님';
 
   @override
-  String get scannerBody => 'Scan a barcode and it sends you the food, ready to check.';
+  String get scannerBody => '바코드를 스캔하면 확인할 준비가 된 음식이 전송됩니다.';
 
   @override
-  String get scannerBody2 => 'It looks products up online, so it lives in its own app.';
+  String get scannerBody2 => '온라인으로 제품을 찾기 때문에 별도 앱으로 제공됩니다.';
 
   @override
-  String get scannerGet => 'Get GymMane Scanner';
+  String get scannerGet => 'GymMane 스캐너 받기';
 
   @override
-  String get aiCoachTitle => 'Fitora AI Coach';
+  String get aiCoachTitle => 'Fitora AI 코치';
 
   @override
-  String get aiCoachGenerating => 'Generating...';
+  String get aiCoachGenerating => '생성 중...';
 
   @override
-  String get aiCoachReady => 'Offline AI Ready';
+  String get aiCoachReady => '오프라인 AI 준비';
 
   @override
-  String get aiCoachModelManager => 'Model Manager';
+  String get aiCoachModelManager => '모델 관리자';
 
   @override
   String aiCoachDownloadingModel(int pct) {
-    return 'Downloading AI Model ($pct%)';
+    return 'AI 모델 다운로드 중($pct%)';
   }
 
   @override
-  String get aiCoachHint => 'Ask about workouts, form, or tips...';
+  String get aiCoachHint => '운동, 양식, 팁에 대해 물어보세요...';
 
   @override
-  String get aiCoachEmptyTitle => 'Your Offline AI Fitness Coach';
+  String get aiCoachEmptyTitle => '오프라인 AI 피트니스 코치';
 
   @override
-  String get aiCoachEmptyBody => '100% offline intelligence. Your workout data stays private on your device.';
+  String get aiCoachEmptyBody => '100% 오프라인 인텔리전스. 귀하의 운동 데이터는 귀하의 기기에 비공개로 유지됩니다.';
 
   @override
-  String get aiCoachModelDownload => 'AI Model Manager & Download';
+  String get aiCoachModelDownload => 'AI 모델 관리자 및 다운로드';
 
   @override
-  String get aiCoachSuggestion1 => 'Analyze my recent workout progress';
+  String get aiCoachSuggestion1 => '나의 최근 운동 진행 상황을 분석하세요';
 
   @override
-  String get aiCoachSuggestion2 => 'What are the best alternatives to squats?';
+  String get aiCoachSuggestion2 => '스쿼트의 가장 좋은 대안은 무엇입니까?';
 
   @override
-  String get aiCoachSuggestion3 => 'How to improve bicep curl technique?';
+  String get aiCoachSuggestion3 => '바이셉 컬 기술을 향상시키는 방법은 무엇입니까?';
 
   @override
-  String get aiCoachSuggestion4 => 'Give me optimal recovery advice';
+  String get aiCoachSuggestion4 => '최적의 회복 조언 제공';
 
   @override
-  String get aiCoachSheetTitle => 'Offline AI Model Manager';
+  String get aiCoachSheetTitle => '오프라인 AI 모델 관리자';
 
   @override
   String aiCoachDeviceRam(String ram, String rec) {
-    return 'Device RAM: $ram GB (Recommended: $rec)';
+    return '장치 RAM: $ram GB(권장: $rec)';
   }
 
   @override
-  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Lightweight · ~0.4 GB)';
+  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B(경량 · ~0.4GB)';
 
   @override
-  String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
+  String get aiCoachModelLightSubtitle => 'RAM이 적은 장치에 최적화되었습니다. 빠르고 효율적인 응답.';
 
   @override
-  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Advanced · ~1 GB)';
+  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B(고급 · ~1GB)';
 
   @override
-  String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';
+  String get aiCoachModelAdvSubtitle => '6GB 이상의 RAM 장치용. 더 깊은 피트니스 추론 및 계획.';
 
   @override
-  String get aiCoachDownloading => 'Downloading...';
+  String get aiCoachDownloading => '다운로드 중...';
 
   @override
   String aiCoachStartDownload(String model) {
-    return 'Start Download $model';
+    return '$model 다운로드 시작';
   }
 }

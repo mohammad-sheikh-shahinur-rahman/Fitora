@@ -1403,10 +1403,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get aboutGymmane => '关于 Fitora';
 
   @override
-  String get appTagline => 'Fitness tracking, refined.';
+  String get appTagline => '健身追踪，精致。';
 
   @override
-  String get publisherLabel => 'Publisher';
+  String get publisherLabel => '出版商';
 
   @override
   String get yourProfile => '个人资料';
@@ -7155,7 +7155,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get voiceAnd => '';
+  String get voiceAnd => '和';
 
   @override
   String get repRecordsTitle => '各次数的最佳重量';
@@ -7665,70 +7665,69 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get foodAiRow => 'Fill in with an AI';
+  String get foodAiRow => '用AI填写';
 
   @override
-  String get foodAiRowHint => 'From a label, a screenshot or a link';
+  String get foodAiRowHint => '来自标签、屏幕截图或链接';
 
   @override
-  String get foodAiTitle => 'Food with AI';
+  String get foodAiTitle => '使用人工智能的食品';
 
   @override
-  String get foodAiHow =>
-      'Copy the request and paste it into any chatbot together with a photo of the nutrition label, a screenshot of the product or a link to it. Then paste its answer here.';
+  String get foodAiHow => '复制请求并将其与营养标签照片、产品屏幕截图或其链接粘贴到任何聊天机器人中。然后将其答案粘贴到此处。';
 
   @override
-  String get foodAiCheck => 'The form fills itself in. Check the values against the label before saving.';
+  String get foodAiCheck => '表单会自行填写。保存前对照标签检查值。';
 
   @override
-  String get foodAiFill => 'Fill in the food';
+  String get foodAiFill => '填入食物';
 
   @override
-  String get foodAiFilled => 'Food filled in';
+  String get foodAiFilled => '食物已填满';
 
   @override
-  String get foodAiFilledHint => 'Check the values before saving';
+  String get foodAiFilledHint => '保存前检查值';
 
   @override
-  String get fastAdd => 'Add a past fast';
+  String get fastAdd => '添加过去的禁食期';
 
   @override
-  String get fastAddTitle => 'Add a fast';
+  String get fastAddTitle => '添加禁食期';
 
   @override
-  String get fastEditTitle => 'Edit fast';
+  String get fastEditTitle => '编辑禁食期';
 
   @override
-  String get fastStartRow => 'Start';
+  String get fastStartRow => '开始';
 
   @override
-  String get fastEndRow => 'End';
+  String get fastEndRow => '结束';
 
   @override
-  String get fastEndedAt => 'When did you end it?';
+  String get fastEndedAt => '你什么时候结束的？';
 
   @override
   String fastLasted(String time) {
-    return 'Lasted $time';
+    return '持续$time';
   }
 
   @override
-  String get fastErrFuture => 'The end can\'t be later than now';
+  String get fastErrFuture => '结束不能晚于现在';
 
   @override
-  String get fastErrOrder => 'The end has to come after the start';
+  String get fastErrOrder => '结束必须在开始之后到来';
 
   @override
-  String get fastErrShort => 'A fast lasts at least 10 minutes';
+  String get fastErrShort => '禁食期至少持续 10 分钟';
 
   @override
-  String get fastErrOverlap => 'It overlaps another fast';
+  String get fastErrOverlap => '它与另一个禁食期重叠';
 
   @override
-  String get fastSaved => 'Fast saved';
+  String get fastSaved => '保存禁食期';
 
   @override
-  String get fastAdjust => 'Adjust';
+  String get fastAdjust => '调整';
 
   @override
   String get keepCounting => '继续计时';
@@ -8004,22 +8003,21 @@ class AppLocalizationsZh extends AppLocalizations {
   String get watchTip => '测试版：还没在所有手表上试过。如有问题，请在 GitHub 上告诉我们。';
 
   @override
-  String get mineralsTracker => 'Iron and potassium';
+  String get mineralsTracker => '铁和钾';
 
   @override
-  String get ironLabel => 'Iron';
+  String get ironLabel => '铁';
 
   @override
-  String get potassiumLabel => 'Potassium';
+  String get potassiumLabel => '钾';
 
   @override
   String mineralsCoverage(int known, int total) {
-    return '$known of $total foods today have iron and potassium';
+    return '今天的 $total 食物中的 $known 含有铁和钾';
   }
 
   @override
-  String get mineralsHint =>
-      'Few foods in the list come with iron and potassium, so the total only counts the ones that do. Add them to your own foods or with the AI.';
+  String get mineralsHint => '列表中很少有食物含有铁和钾，因此总数仅计算含有铁和钾的食物。将它们添加到您自己的食物中或通过人工智能添加。';
 
   @override
   String get qsRow => '快捷设置磁贴';
@@ -8236,17 +8234,16 @@ class AppLocalizationsZh extends AppLocalizations {
   String get breathDone => '完成';
 
   @override
-  String get mealAiNoData => 'The AI answered in words, with no data';
+  String get mealAiNoData => 'AI 用文字回答，没有数据';
 
   @override
-  String get mealAiNoDataHint =>
-      'Paste the whole request again. Some assistants refuse when they can’t see the photo or the meal isn’t clear: describe it in one sentence.';
+  String get mealAiNoDataHint => '再次粘贴整个请求。有的助理因为看不到照片或者饭菜不清楚而拒绝：用一句话描述一下。';
 
   @override
-  String get mealAiCutOff => 'The answer got cut off';
+  String get mealAiCutOff => '答案被截断了';
 
   @override
-  String get mealAiCutOffHint => 'Ask it to send the rest, or to answer with fewer foods.';
+  String get mealAiCutOffHint => '要求它发送其余的食物，或者用更少的食物来回答。';
 
   @override
   String get recoveryGoal => '目标';
@@ -8496,70 +8493,69 @@ class AppLocalizationsZh extends AppLocalizations {
   String get routineGroupHint => '分组是整理训练计划的文件夹。动作仍保留在计划中。';
 
   @override
-  String get ramadanSuhoor => 'Suhoor';
+  String get ramadanSuhoor => '封斋节';
 
   @override
-  String get ramadanIftar => 'Iftar';
+  String get ramadanIftar => '开斋饭';
 
   @override
-  String get ramadanMode => 'Ramadan mode';
+  String get ramadanMode => '斋月模式';
 
   @override
-  String get ramadanModeHint =>
-      'Fast from suhoor to iftar every day, count your fasts and the days to make up. Breakfast and dinner become Suhoor and Iftar.';
+  String get ramadanModeHint => '每天从封斋节到开斋节斋戒，计算你的斋戒和补斋的天数。早餐和晚餐变成封斋饭和开斋饭。';
 
   @override
-  String get ramadanTimesHint => 'Use your city\'s times and adjust them every few days.';
+  String get ramadanTimesHint => '使用您所在城市的时间并每隔几天调整一次。';
 
   @override
   String ramadanDay(int n) {
-    return 'Ramadan · day $n';
+    return '斋月·日 $n';
   }
 
   @override
-  String get ramadanUntilIftar => 'Until iftar';
+  String get ramadanUntilIftar => '直到开斋饭';
 
   @override
-  String get ramadanEatWindow => 'You can eat';
+  String get ramadanEatWindow => '可以进食';
 
   @override
   String ramadanIftarAt(String time) {
-    return 'Iftar at $time';
+    return '$time 开斋饭';
   }
 
   @override
   String ramadanSuhoorUntil(String time) {
-    return 'Suhoor until $time';
+    return '封斋直到$time';
   }
 
   @override
-  String get ramadanSkippedToday => 'Not fasting today';
+  String get ramadanSkippedToday => '今天没有禁食';
 
   @override
-  String get ramadanSkippedHint => 'It counts as a day to make up';
+  String get ramadanSkippedHint => '补起来算一天';
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n 禁食日', one: '1 禁食日');
     return '$_temp0';
   }
 
   @override
   String ramadanOwed(int n) {
-    return '$n to make up';
+    return '$n 天需补';
   }
 
   @override
-  String get ramadanSkip => 'Not fasting today';
+  String get ramadanSkip => '今天没有禁食';
 
   @override
-  String get ramadanSkipUndo => 'Fasting today';
+  String get ramadanSkipUndo => '今天封斋';
 
   @override
-  String get ramadanRestart => 'Start a new Ramadan';
+  String get ramadanRestart => '开始新的斋月';
 
   @override
-  String get ramadanRestartBody => 'Your fasts and days to make up go back to zero.';
+  String get ramadanRestartBody => '您的禁食和补食天数将归零。';
 
   @override
   String get trendFullView => '完整视图';
@@ -8738,138 +8734,138 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get suppProgressTitle => 'Supplement streak';
+  String get suppProgressTitle => '补剂连续记录';
 
   @override
-  String get suppProgressAll => 'All supplements';
+  String get suppProgressAll => '所有补充剂';
 
   @override
-  String get suppStreakNow => 'Streak';
+  String get suppStreakNow => '当前连续';
 
   @override
-  String get suppStreakBest => 'Best streak';
+  String get suppStreakBest => '最佳连续';
 
   @override
-  String get suppThisMonth => 'This month';
+  String get suppThisMonth => '这个月';
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n 天', one: '1天');
     return '$_temp0';
   }
 
   @override
-  String get suppLegendAll => 'All taken';
+  String get suppLegendAll => '全部服用';
 
   @override
-  String get suppLegendSome => 'Some';
+  String get suppLegendSome => '部分服用';
 
   @override
-  String get suppLegendNone => 'Missed';
+  String get suppLegendNone => '未服用';
 
   @override
-  String get suppEachOne => 'Each one, last 30 days';
+  String get suppEachOne => '各项补剂，最近 30 天';
 
   @override
-  String get suppSince => 'Taking it since';
+  String get suppSince => '服用起始';
 
   @override
-  String get suppTotalTakes => 'Times taken';
+  String get suppTotalTakes => '服用次数';
 
   @override
-  String get suppLast30 => 'Last 30 days';
+  String get suppLast30 => '过去 30 天';
 
   @override
-  String get suppNotDueYet => 'Nothing due yet';
+  String get suppNotDueYet => '暂无需服用';
 
   @override
-  String get scanRow => 'Scan a barcode';
+  String get scanRow => '扫描条形码';
 
   @override
-  String get scanRowHint => 'With GymMane Scanner';
+  String get scanRowHint => '使用 GymMane 扫描仪';
 
   @override
   String get scannerTitle => 'GymMane Scanner';
 
   @override
-  String get scannerKicker => 'Community app · not part of Fitora';
+  String get scannerKicker => '社区应用程序·不属于 Fitora';
 
   @override
-  String get scannerBody => 'Scan a barcode and it sends you the food, ready to check.';
+  String get scannerBody => '扫描条形码即可获取食品信息，方便核对。';
 
   @override
-  String get scannerBody2 => 'It looks products up online, so it lives in its own app.';
+  String get scannerBody2 => '它需要联网查询产品，因此是独立应用。';
 
   @override
-  String get scannerGet => 'Get GymMane Scanner';
+  String get scannerGet => '获取 GymMane 扫描仪';
 
   @override
-  String get aiCoachTitle => 'Fitora AI Coach';
+  String get aiCoachTitle => 'Fitora 人工智能教练';
 
   @override
-  String get aiCoachGenerating => 'Generating...';
+  String get aiCoachGenerating => '生成...';
 
   @override
-  String get aiCoachReady => 'Offline AI Ready';
+  String get aiCoachReady => '离线人工智能就绪';
 
   @override
-  String get aiCoachModelManager => 'Model Manager';
+  String get aiCoachModelManager => '模特经理';
 
   @override
   String aiCoachDownloadingModel(int pct) {
-    return 'Downloading AI Model ($pct%)';
+    return '下载AI模型（$pct%）';
   }
 
   @override
-  String get aiCoachHint => 'Ask about workouts, form, or tips...';
+  String get aiCoachHint => '询问锻炼、形式或技巧...';
 
   @override
-  String get aiCoachEmptyTitle => 'Your Offline AI Fitness Coach';
+  String get aiCoachEmptyTitle => '您的离线AI健身教练';
 
   @override
-  String get aiCoachEmptyBody => '100% offline intelligence. Your workout data stays private on your device.';
+  String get aiCoachEmptyBody => '100%离线智能。您的锻炼数据在您的设备上保持私密。';
 
   @override
-  String get aiCoachModelDownload => 'AI Model Manager & Download';
+  String get aiCoachModelDownload => 'AI模型管理器及下载';
 
   @override
-  String get aiCoachSuggestion1 => 'Analyze my recent workout progress';
+  String get aiCoachSuggestion1 => '分析我最近的锻炼进度';
 
   @override
-  String get aiCoachSuggestion2 => 'What are the best alternatives to squats?';
+  String get aiCoachSuggestion2 => '深蹲的最佳替代品是什么？';
 
   @override
-  String get aiCoachSuggestion3 => 'How to improve bicep curl technique?';
+  String get aiCoachSuggestion3 => '如何提高二头肌弯举技术？';
 
   @override
-  String get aiCoachSuggestion4 => 'Give me optimal recovery advice';
+  String get aiCoachSuggestion4 => '给我最佳的康复建议';
 
   @override
-  String get aiCoachSheetTitle => 'Offline AI Model Manager';
+  String get aiCoachSheetTitle => '离线AI模型管理器';
 
   @override
   String aiCoachDeviceRam(String ram, String rec) {
-    return 'Device RAM: $ram GB (Recommended: $rec)';
+    return '设备内存：$ram GB（推荐：$rec）';
   }
 
   @override
-  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Lightweight · ~0.4 GB)';
+  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B（轻量级·~0.4 GB）';
 
   @override
-  String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
+  String get aiCoachModelLightSubtitle => '针对低 RAM 设备进行了优化。快速、高效的响应。';
 
   @override
-  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Advanced · ~1 GB)';
+  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B（高级·~1 GB）';
 
   @override
-  String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';
+  String get aiCoachModelAdvSubtitle => '适用于 6GB 以上 RAM 设备。更深入的健身推理和计划。';
 
   @override
-  String get aiCoachDownloading => 'Downloading...';
+  String get aiCoachDownloading => '正在下载...';
 
   @override
   String aiCoachStartDownload(String model) {
-    return 'Start Download $model';
+    return '开始下载$model';
   }
 }
 
@@ -10272,10 +10268,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get aboutGymmane => '關於 Fitora';
 
   @override
-  String get appTagline => 'Fitness tracking, refined.';
+  String get appTagline => '健身追踪，精緻。';
 
   @override
-  String get publisherLabel => 'Publisher';
+  String get publisherLabel => '出版商';
 
   @override
   String get yourProfile => '你的個人檔案';
@@ -16041,7 +16037,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get voiceAnd => '';
+  String get voiceAnd => '和';
 
   @override
   String get repRecordsTitle => '各次數的最佳重量';
@@ -16551,70 +16547,69 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get foodAiRow => 'Fill in with an AI';
+  String get foodAiRow => '用AI填寫';
 
   @override
-  String get foodAiRowHint => 'From a label, a screenshot or a link';
+  String get foodAiRowHint => '來自標籤、螢幕截圖或鏈接';
 
   @override
-  String get foodAiTitle => 'Food with AI';
+  String get foodAiTitle => '使用人工智慧的食品';
 
   @override
-  String get foodAiHow =>
-      'Copy the request and paste it into any chatbot together with a photo of the nutrition label, a screenshot of the product or a link to it. Then paste its answer here.';
+  String get foodAiHow => '複製請求並將其與營養標籤照片、產品螢幕截圖或其連結貼上到任何聊天機器人。然後將其答案貼到此處。';
 
   @override
-  String get foodAiCheck => 'The form fills itself in. Check the values against the label before saving.';
+  String get foodAiCheck => '表單會自行填寫。儲存前對照標籤檢查值。';
 
   @override
-  String get foodAiFill => 'Fill in the food';
+  String get foodAiFill => '填入食物';
 
   @override
-  String get foodAiFilled => 'Food filled in';
+  String get foodAiFilled => '食物已填滿';
 
   @override
-  String get foodAiFilledHint => 'Check the values before saving';
+  String get foodAiFilledHint => '儲存前檢查值';
 
   @override
-  String get fastAdd => 'Add a past fast';
+  String get fastAdd => '添加過去的禁食期';
 
   @override
-  String get fastAddTitle => 'Add a fast';
+  String get fastAddTitle => '添加禁食期';
 
   @override
-  String get fastEditTitle => 'Edit fast';
+  String get fastEditTitle => '編輯禁食期';
 
   @override
-  String get fastStartRow => 'Start';
+  String get fastStartRow => '開始';
 
   @override
-  String get fastEndRow => 'End';
+  String get fastEndRow => '結束';
 
   @override
-  String get fastEndedAt => 'When did you end it?';
+  String get fastEndedAt => '你什麼時候結束的？';
 
   @override
   String fastLasted(String time) {
-    return 'Lasted $time';
+    return '持續$time';
   }
 
   @override
-  String get fastErrFuture => 'The end can\'t be later than now';
+  String get fastErrFuture => '結束不能晚於現在';
 
   @override
-  String get fastErrOrder => 'The end has to come after the start';
+  String get fastErrOrder => '結束必須在開始之後到來';
 
   @override
-  String get fastErrShort => 'A fast lasts at least 10 minutes';
+  String get fastErrShort => '禁食期至少持續 10 分鐘';
 
   @override
-  String get fastErrOverlap => 'It overlaps another fast';
+  String get fastErrOverlap => '它與另一個禁食期重疊';
 
   @override
-  String get fastSaved => 'Fast saved';
+  String get fastSaved => '保存禁食期';
 
   @override
-  String get fastAdjust => 'Adjust';
+  String get fastAdjust => '調整';
 
   @override
   String get keepCounting => '繼續計時';
@@ -16890,22 +16885,21 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get watchTip => '測試版：還沒在所有手錶上試過。如有問題，請在 GitHub 上告訴我們。';
 
   @override
-  String get mineralsTracker => 'Iron and potassium';
+  String get mineralsTracker => '鐵和鉀';
 
   @override
-  String get ironLabel => 'Iron';
+  String get ironLabel => '鐵';
 
   @override
-  String get potassiumLabel => 'Potassium';
+  String get potassiumLabel => '鉀';
 
   @override
   String mineralsCoverage(int known, int total) {
-    return '$known of $total foods today have iron and potassium';
+    return '今天的 $total 食物中的 $known 含有鐵和鉀';
   }
 
   @override
-  String get mineralsHint =>
-      'Few foods in the list come with iron and potassium, so the total only counts the ones that do. Add them to your own foods or with the AI.';
+  String get mineralsHint => '清單中很少有食物含有鐵和鉀，因此總數僅計算含有鐵和鉀的食物。將它們添加到您自己的食物中或透過人工智慧添加。';
 
   @override
   String get qsRow => '快速設定圖塊';
@@ -17122,17 +17116,16 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get breathDone => '完成';
 
   @override
-  String get mealAiNoData => 'The AI answered in words, with no data';
+  String get mealAiNoData => 'AI 用文字回答，沒有數據';
 
   @override
-  String get mealAiNoDataHint =>
-      'Paste the whole request again. Some assistants refuse when they can’t see the photo or the meal isn’t clear: describe it in one sentence.';
+  String get mealAiNoDataHint => '再次貼上整個請求。有的助理因為看不到照片或飯菜不清楚而拒絕：用一句話描述一下。';
 
   @override
-  String get mealAiCutOff => 'The answer got cut off';
+  String get mealAiCutOff => '答案被截斷了';
 
   @override
-  String get mealAiCutOffHint => 'Ask it to send the rest, or to answer with fewer foods.';
+  String get mealAiCutOffHint => '要求它發送其餘的食物，或用更少的食物來回答。';
 
   @override
   String get recoveryGoal => '目標';
@@ -17382,70 +17375,69 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get routineGroupHint => '分組是整理訓練計畫的資料夾。動作仍保留在計畫中。';
 
   @override
-  String get ramadanSuhoor => 'Suhoor';
+  String get ramadanSuhoor => '封齋節';
 
   @override
-  String get ramadanIftar => 'Iftar';
+  String get ramadanIftar => '開齋飯';
 
   @override
-  String get ramadanMode => 'Ramadan mode';
+  String get ramadanMode => '齋戒月模式';
 
   @override
-  String get ramadanModeHint =>
-      'Fast from suhoor to iftar every day, count your fasts and the days to make up. Breakfast and dinner become Suhoor and Iftar.';
+  String get ramadanModeHint => '每天從封齋期到開齋節齋戒，計算你的齋戒和補齋的天數。早餐和晚餐變成封齋飯和開齋飯。';
 
   @override
-  String get ramadanTimesHint => 'Use your city\'s times and adjust them every few days.';
+  String get ramadanTimesHint => '使用您所在城市的時間並每隔幾天調整一次。';
 
   @override
   String ramadanDay(int n) {
-    return 'Ramadan · day $n';
+    return '齋戒月·日 $n';
   }
 
   @override
-  String get ramadanUntilIftar => 'Until iftar';
+  String get ramadanUntilIftar => '直到開齋飯';
 
   @override
-  String get ramadanEatWindow => 'You can eat';
+  String get ramadanEatWindow => '可以進食';
 
   @override
   String ramadanIftarAt(String time) {
-    return 'Iftar at $time';
+    return '$time 開齋飯';
   }
 
   @override
   String ramadanSuhoorUntil(String time) {
-    return 'Suhoor until $time';
+    return '封齋直到$time';
   }
 
   @override
-  String get ramadanSkippedToday => 'Not fasting today';
+  String get ramadanSkippedToday => '今天沒有禁食';
 
   @override
-  String get ramadanSkippedHint => 'It counts as a day to make up';
+  String get ramadanSkippedHint => '補起來算一天';
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n 禁食日', one: '1 禁食日');
     return '$_temp0';
   }
 
   @override
   String ramadanOwed(int n) {
-    return '$n to make up';
+    return '$n 天需補';
   }
 
   @override
-  String get ramadanSkip => 'Not fasting today';
+  String get ramadanSkip => '今天沒有禁食';
 
   @override
-  String get ramadanSkipUndo => 'Fasting today';
+  String get ramadanSkipUndo => '今天封齋';
 
   @override
-  String get ramadanRestart => 'Start a new Ramadan';
+  String get ramadanRestart => '開啟新的齋戒月';
 
   @override
-  String get ramadanRestartBody => 'Your fasts and days to make up go back to zero.';
+  String get ramadanRestartBody => '您的禁食和補食天數將歸零。';
 
   @override
   String get trendFullView => '完整檢視';
@@ -17624,137 +17616,137 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get suppProgressTitle => 'Supplement streak';
+  String get suppProgressTitle => '補充劑連續記錄';
 
   @override
-  String get suppProgressAll => 'All supplements';
+  String get suppProgressAll => '所有補充劑';
 
   @override
-  String get suppStreakNow => 'Streak';
+  String get suppStreakNow => '目前連續';
 
   @override
-  String get suppStreakBest => 'Best streak';
+  String get suppStreakBest => '最佳連續';
 
   @override
-  String get suppThisMonth => 'This month';
+  String get suppThisMonth => '這個月';
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n 天', one: '1天');
     return '$_temp0';
   }
 
   @override
-  String get suppLegendAll => 'All taken';
+  String get suppLegendAll => '全部服用';
 
   @override
-  String get suppLegendSome => 'Some';
+  String get suppLegendSome => '部分服用';
 
   @override
-  String get suppLegendNone => 'Missed';
+  String get suppLegendNone => '未服用';
 
   @override
-  String get suppEachOne => 'Each one, last 30 days';
+  String get suppEachOne => '各項補充劑，最近 30 天';
 
   @override
-  String get suppSince => 'Taking it since';
+  String get suppSince => '服用起始';
 
   @override
-  String get suppTotalTakes => 'Times taken';
+  String get suppTotalTakes => '服用次數';
 
   @override
-  String get suppLast30 => 'Last 30 days';
+  String get suppLast30 => '過去 30 天';
 
   @override
-  String get suppNotDueYet => 'Nothing due yet';
+  String get suppNotDueYet => '尚無需服用';
 
   @override
-  String get scanRow => 'Scan a barcode';
+  String get scanRow => '掃描條碼';
 
   @override
-  String get scanRowHint => 'With GymMane Scanner';
+  String get scanRowHint => '使用 GymMane 掃描儀';
 
   @override
   String get scannerTitle => 'GymMane Scanner';
 
   @override
-  String get scannerKicker => 'Community app · not part of Fitora';
+  String get scannerKicker => '社群應用程式·不屬於 Fitora';
 
   @override
-  String get scannerBody => 'Scan a barcode and it sends you the food, ready to check.';
+  String get scannerBody => '掃描條碼即可取得食品資訊，方便核對。';
 
   @override
-  String get scannerBody2 => 'It looks products up online, so it lives in its own app.';
+  String get scannerBody2 => '它需要連網查詢產品，因此是獨立應用程式。';
 
   @override
-  String get scannerGet => 'Get GymMane Scanner';
+  String get scannerGet => '取得 GymMane 掃描儀';
 
   @override
-  String get aiCoachTitle => 'Fitora AI Coach';
+  String get aiCoachTitle => 'Fitora 人工智慧教練';
 
   @override
-  String get aiCoachGenerating => 'Generating...';
+  String get aiCoachGenerating => '生成...';
 
   @override
-  String get aiCoachReady => 'Offline AI Ready';
+  String get aiCoachReady => '離線人工智慧就緒';
 
   @override
-  String get aiCoachModelManager => 'Model Manager';
+  String get aiCoachModelManager => '模特兒經理';
 
   @override
   String aiCoachDownloadingModel(int pct) {
-    return 'Downloading AI Model ($pct%)';
+    return '下載AI模型（$pct%）';
   }
 
   @override
-  String get aiCoachHint => 'Ask about workouts, form, or tips...';
+  String get aiCoachHint => '詢問運動、形式或技巧...';
 
   @override
-  String get aiCoachEmptyTitle => 'Your Offline AI Fitness Coach';
+  String get aiCoachEmptyTitle => '您的離線AI健身教練';
 
   @override
-  String get aiCoachEmptyBody => '100% offline intelligence. Your workout data stays private on your device.';
+  String get aiCoachEmptyBody => '100%離線智能。您的锻炼数据在您的设备上保持私密。';
 
   @override
-  String get aiCoachModelDownload => 'AI Model Manager & Download';
+  String get aiCoachModelDownload => 'AI模型管理器及下載';
 
   @override
-  String get aiCoachSuggestion1 => 'Analyze my recent workout progress';
+  String get aiCoachSuggestion1 => '分析我最近的鍛鍊進度';
 
   @override
-  String get aiCoachSuggestion2 => 'What are the best alternatives to squats?';
+  String get aiCoachSuggestion2 => '深蹲的最佳替代品是什麼？';
 
   @override
-  String get aiCoachSuggestion3 => 'How to improve bicep curl technique?';
+  String get aiCoachSuggestion3 => '如何提升二頭肌彎舉技術？';
 
   @override
-  String get aiCoachSuggestion4 => 'Give me optimal recovery advice';
+  String get aiCoachSuggestion4 => '給我最佳的復健建議';
 
   @override
-  String get aiCoachSheetTitle => 'Offline AI Model Manager';
+  String get aiCoachSheetTitle => '離線AI模型管理器';
 
   @override
   String aiCoachDeviceRam(String ram, String rec) {
-    return 'Device RAM: $ram GB (Recommended: $rec)';
+    return '裝置記憶體：$ram GB（建議：$rec）';
   }
 
   @override
-  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Lightweight · ~0.4 GB)';
+  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B（輕量級·~0.4 GB）';
 
   @override
-  String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
+  String get aiCoachModelLightSubtitle => '針對低 RAM 設備進行了最佳化。快速、高效率的響應。';
 
   @override
-  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Advanced · ~1 GB)';
+  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B（高級·~1 GB）';
 
   @override
-  String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';
+  String get aiCoachModelAdvSubtitle => '適用於 6GB 以上 RAM 裝置。更深入的健身推理和計劃。';
 
   @override
-  String get aiCoachDownloading => 'Downloading...';
+  String get aiCoachDownloading => '正在下載...';
 
   @override
   String aiCoachStartDownload(String model) {
-    return 'Start Download $model';
+    return '開始下載$model';
   }
 }

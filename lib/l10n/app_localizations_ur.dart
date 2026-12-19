@@ -1457,10 +1457,10 @@ class AppLocalizationsUr extends AppLocalizations {
   String get aboutGymmane => 'Fitora کے بارے میں';
 
   @override
-  String get appTagline => 'Fitness tracking, refined.';
+  String get appTagline => 'فٹنس ٹریکنگ، بہتر۔';
 
   @override
-  String get publisherLabel => 'Publisher';
+  String get publisherLabel => 'پبلشر';
 
   @override
   String get yourProfile => 'تمہارا پروفائل';
@@ -7927,70 +7927,70 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get foodAiRow => 'Fill in with an AI';
+  String get foodAiRow => 'AI کے ساتھ بھریں۔';
 
   @override
-  String get foodAiRowHint => 'From a label, a screenshot or a link';
+  String get foodAiRowHint => 'لیبل، اسکرین شاٹ یا لنک سے';
 
   @override
-  String get foodAiTitle => 'Food with AI';
+  String get foodAiTitle => 'AI کا استعمال کرتے ہوئے کھانا';
 
   @override
   String get foodAiHow =>
-      'Copy the request and paste it into any chatbot together with a photo of the nutrition label, a screenshot of the product or a link to it. Then paste its answer here.';
+      'درخواست کو کاپی کریں اور اسے نیوٹریشن لیبل کی تصویر، پروڈکٹ کا اسکرین شاٹ یا اس کے لنک کے ساتھ کسی بھی چیٹ بوٹ میں چسپاں کریں۔ پھر اس کا جواب یہاں چسپاں کریں۔';
 
   @override
-  String get foodAiCheck => 'The form fills itself in. Check the values against the label before saving.';
+  String get foodAiCheck => 'فارم خود کو بھرتا ہے۔ محفوظ کرنے سے پہلے لیبل کے خلاف اقدار کو چیک کریں۔';
 
   @override
-  String get foodAiFill => 'Fill in the food';
+  String get foodAiFill => 'کھانا بھرو';
 
   @override
-  String get foodAiFilled => 'Food filled in';
+  String get foodAiFilled => 'کھانا بھر گیا۔';
 
   @override
-  String get foodAiFilledHint => 'Check the values before saving';
+  String get foodAiFilledHint => 'محفوظ کرنے سے پہلے اقدار کو چیک کریں۔';
 
   @override
-  String get fastAdd => 'Add a past fast';
+  String get fastAdd => 'گزشتہ روزے کی مدت شامل کریں۔';
 
   @override
-  String get fastAddTitle => 'Add a fast';
+  String get fastAddTitle => 'روزے کی مدت شامل کریں۔';
 
   @override
-  String get fastEditTitle => 'Edit fast';
+  String get fastEditTitle => 'روزے کی مدت میں ترمیم کریں۔';
 
   @override
-  String get fastStartRow => 'Start';
+  String get fastStartRow => 'شروع کریں۔';
 
   @override
-  String get fastEndRow => 'End';
+  String get fastEndRow => 'ختم';
 
   @override
-  String get fastEndedAt => 'When did you end it?';
+  String get fastEndedAt => 'آپ نے اسے کب ختم کیا؟';
 
   @override
   String fastLasted(String time) {
-    return 'Lasted $time';
+    return '$time تک جاری رہا۔';
   }
 
   @override
-  String get fastErrFuture => 'The end can\'t be later than now';
+  String get fastErrFuture => 'انجام اب کے بعد نہیں ہو سکتا';
 
   @override
-  String get fastErrOrder => 'The end has to come after the start';
+  String get fastErrOrder => 'آغاز کے بعد انجام آنا ہے۔';
 
   @override
-  String get fastErrShort => 'A fast lasts at least 10 minutes';
+  String get fastErrShort => 'روزے کی مدت کم از کم 10 منٹ ہوتی ہے۔';
 
   @override
-  String get fastErrOverlap => 'It overlaps another fast';
+  String get fastErrOverlap => 'یہ روزے کی ایک اور مدت کو اوور لیپ کرتا ہے۔';
 
   @override
-  String get fastSaved => 'Fast saved';
+  String get fastSaved => 'روزے کی مدت بچ گئی۔';
 
   @override
-  String get fastAdjust => 'Adjust';
+  String get fastAdjust => 'ایڈجسٹ کریں۔';
 
   @override
   String get keepCounting => 'گنتی جاری رکھیں';
@@ -8268,22 +8268,22 @@ class AppLocalizationsUr extends AppLocalizations {
   String get watchTip => 'بیٹا: ابھی ہر گھڑی پر آزمایا نہیں گیا۔ اگر کام نہ کرے تو GitHub پر بتائیں۔';
 
   @override
-  String get mineralsTracker => 'Iron and potassium';
+  String get mineralsTracker => 'آئرن اور پوٹاشیم';
 
   @override
-  String get ironLabel => 'Iron';
+  String get ironLabel => 'آئرن';
 
   @override
-  String get potassiumLabel => 'Potassium';
+  String get potassiumLabel => 'پوٹاشیم';
 
   @override
   String mineralsCoverage(int known, int total) {
-    return '$known of $total foods today have iron and potassium';
+    return '$known $total کھانے کی اشیاء میں آج آئرن اور پوٹاشیم ہوتا ہے۔';
   }
 
   @override
   String get mineralsHint =>
-      'Few foods in the list come with iron and potassium, so the total only counts the ones that do. Add them to your own foods or with the AI.';
+      'فہرست میں کچھ غذائیں آئرن اور پوٹاشیم کے ساتھ آتی ہیں، اس لیے کل صرف وہی شمار کیے جاتے ہیں جو کرتے ہیں۔ انہیں اپنے کھانے میں یا AI کے ساتھ شامل کریں۔';
 
   @override
   String get qsRow => 'فوری ترتیبات کی ٹائلیں';
@@ -8502,17 +8502,17 @@ class AppLocalizationsUr extends AppLocalizations {
   String get breathDone => 'ہو گیا';
 
   @override
-  String get mealAiNoData => 'The AI answered in words, with no data';
+  String get mealAiNoData => 'AI نے بغیر کسی ڈیٹا کے الفاظ میں جواب دیا۔';
 
   @override
   String get mealAiNoDataHint =>
-      'Paste the whole request again. Some assistants refuse when they can’t see the photo or the meal isn’t clear: describe it in one sentence.';
+      'پوری درخواست دوبارہ چسپاں کریں۔ کچھ معاونین انکار کرتے ہیں جب وہ تصویر نہیں دیکھ پاتے یا کھانا واضح نہیں ہوتا: اسے ایک جملے میں بیان کریں۔';
 
   @override
-  String get mealAiCutOff => 'The answer got cut off';
+  String get mealAiCutOff => 'جواب منقطع ہو گیا۔';
 
   @override
-  String get mealAiCutOffHint => 'Ask it to send the rest, or to answer with fewer foods.';
+  String get mealAiCutOffHint => 'اس سے پوچھیں کہ باقی بھیج دیں، یا کم کھانے کے ساتھ جواب دیں۔';
 
   @override
   String get recoveryGoal => 'ہدف';
@@ -8765,70 +8765,70 @@ class AppLocalizationsUr extends AppLocalizations {
   String get routineGroupHint => 'گروپ آپ کے معمولات ترتیب دینے کا فولڈر ہے۔ ورزشیں معمول میں ہی رہتی ہیں۔';
 
   @override
-  String get ramadanSuhoor => 'Suhoor';
+  String get ramadanSuhoor => 'سحری';
 
   @override
-  String get ramadanIftar => 'Iftar';
+  String get ramadanIftar => 'افطار';
 
   @override
-  String get ramadanMode => 'Ramadan mode';
+  String get ramadanMode => 'رمضان موڈ';
 
   @override
   String get ramadanModeHint =>
-      'Fast from suhoor to iftar every day, count your fasts and the days to make up. Breakfast and dinner become Suhoor and Iftar.';
+      'سحری سے افطار تک ہر روز روزہ رکھیں، اپنے روزے اور قضاء کے دن شمار کریں۔ ناشتہ اور رات کا کھانا سحری اور افطار بن جاتا ہے۔';
 
   @override
-  String get ramadanTimesHint => 'Use your city\'s times and adjust them every few days.';
+  String get ramadanTimesHint => 'اپنے شہر کے اوقات استعمال کریں اور انہیں ہر چند دن بعد ایڈجسٹ کریں۔';
 
   @override
   String ramadanDay(int n) {
-    return 'Ramadan · day $n';
+    return 'رمضان · دن $n';
   }
 
   @override
-  String get ramadanUntilIftar => 'Until iftar';
+  String get ramadanUntilIftar => 'افطار تک';
 
   @override
-  String get ramadanEatWindow => 'You can eat';
+  String get ramadanEatWindow => 'آپ کھا سکتے ہیں۔';
 
   @override
   String ramadanIftarAt(String time) {
-    return 'Iftar at $time';
+    return '$time پر افطار';
   }
 
   @override
   String ramadanSuhoorUntil(String time) {
-    return 'Suhoor until $time';
+    return 'سحری $time تک';
   }
 
   @override
-  String get ramadanSkippedToday => 'Not fasting today';
+  String get ramadanSkippedToday => 'آج روزہ نہیں ہے۔';
 
   @override
-  String get ramadanSkippedHint => 'It counts as a day to make up';
+  String get ramadanSkippedHint => 'یہ قضاء کے لیے ایک دن شمار ہوتا ہے۔';
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n روزے کے دن', one: '1 روزے کا دن');
     return '$_temp0';
   }
 
   @override
   String ramadanOwed(int n) {
-    return '$n to make up';
+    return '$n روزے قضا';
   }
 
   @override
-  String get ramadanSkip => 'Not fasting today';
+  String get ramadanSkip => 'آج روزہ نہیں ہے۔';
 
   @override
-  String get ramadanSkipUndo => 'Fasting today';
+  String get ramadanSkipUndo => 'آج روزہ رکھنا ہے';
 
   @override
-  String get ramadanRestart => 'Start a new Ramadan';
+  String get ramadanRestart => 'نیا رمضان شروع کریں۔';
 
   @override
-  String get ramadanRestartBody => 'Your fasts and days to make up go back to zero.';
+  String get ramadanRestartBody => 'آپ کے روزے اور قضاء کے دن واپس صفر ہو جاتے ہیں۔';
 
   @override
   String get trendFullView => 'مکمل منظر';
@@ -9009,137 +9009,137 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get suppProgressTitle => 'Supplement streak';
+  String get suppProgressTitle => 'سپلیمنٹ کا تسلسل';
 
   @override
-  String get suppProgressAll => 'All supplements';
+  String get suppProgressAll => 'تمام سپلیمنٹس';
 
   @override
-  String get suppStreakNow => 'Streak';
+  String get suppStreakNow => 'موجودہ اسٹریک';
 
   @override
-  String get suppStreakBest => 'Best streak';
+  String get suppStreakBest => 'بہترین اسٹریک';
 
   @override
-  String get suppThisMonth => 'This month';
+  String get suppThisMonth => 'اس مہینے';
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n دن', one: '1 دن');
     return '$_temp0';
   }
 
   @override
-  String get suppLegendAll => 'All taken';
+  String get suppLegendAll => 'سب لے لیے';
 
   @override
-  String get suppLegendSome => 'Some';
+  String get suppLegendSome => 'کچھ';
 
   @override
-  String get suppLegendNone => 'Missed';
+  String get suppLegendNone => 'نہیں لیا';
 
   @override
-  String get suppEachOne => 'Each one, last 30 days';
+  String get suppEachOne => 'ہر سپلیمنٹ، آخری 30 دن';
 
   @override
-  String get suppSince => 'Taking it since';
+  String get suppSince => 'شروع کرنے کی تاریخ';
 
   @override
-  String get suppTotalTakes => 'Times taken';
+  String get suppTotalTakes => 'کتنے بار لیا';
 
   @override
-  String get suppLast30 => 'Last 30 days';
+  String get suppLast30 => 'آخری 30 دن';
 
   @override
-  String get suppNotDueYet => 'Nothing due yet';
+  String get suppNotDueYet => 'ابھی کسی کی باری نہیں';
 
   @override
-  String get scanRow => 'Scan a barcode';
+  String get scanRow => 'بار کوڈ اسکین کریں۔';
 
   @override
-  String get scanRowHint => 'With GymMane Scanner';
+  String get scanRowHint => 'GymMane سکینر کے ساتھ';
 
   @override
   String get scannerTitle => 'GymMane Scanner';
 
   @override
-  String get scannerKicker => 'Community app · not part of Fitora';
+  String get scannerKicker => 'کمیونٹی ایپ · Fitora کا حصہ نہیں ہے۔';
 
   @override
-  String get scannerBody => 'Scan a barcode and it sends you the food, ready to check.';
+  String get scannerBody => 'بار کوڈ اسکین کریں اور یہ آپ کو کھانا بھیجتا ہے، چیک کرنے کے لیے تیار ہے۔';
 
   @override
-  String get scannerBody2 => 'It looks products up online, so it lives in its own app.';
+  String get scannerBody2 => 'یہ آن لائن مصنوعات تلاش کرتا ہے، اس لیے یہ الگ ایپ ہے۔';
 
   @override
-  String get scannerGet => 'Get GymMane Scanner';
+  String get scannerGet => 'GymMane سکینر حاصل کریں۔';
 
   @override
-  String get aiCoachTitle => 'Fitora AI Coach';
+  String get aiCoachTitle => 'Fitora AI کوچ';
 
   @override
-  String get aiCoachGenerating => 'Generating...';
+  String get aiCoachGenerating => 'پیدا ہو رہا ہے...';
 
   @override
-  String get aiCoachReady => 'Offline AI Ready';
+  String get aiCoachReady => 'آف لائن AI تیار';
 
   @override
-  String get aiCoachModelManager => 'Model Manager';
+  String get aiCoachModelManager => 'ماڈل مینیجر';
 
   @override
   String aiCoachDownloadingModel(int pct) {
-    return 'Downloading AI Model ($pct%)';
+    return 'AI ماڈل ڈاؤن لوڈ ہو رہا ہے ($pct%)';
   }
 
   @override
-  String get aiCoachHint => 'Ask about workouts, form, or tips...';
+  String get aiCoachHint => 'ورزش، فارم، یا تجاویز کے بارے میں پوچھیں...';
 
   @override
-  String get aiCoachEmptyTitle => 'Your Offline AI Fitness Coach';
+  String get aiCoachEmptyTitle => 'آپ کا آف لائن AI فٹنس کوچ';
 
   @override
-  String get aiCoachEmptyBody => '100% offline intelligence. Your workout data stays private on your device.';
+  String get aiCoachEmptyBody => '100% آف لائن انٹیلی جنس۔ آپ کے ورزش کا ڈیٹا آپ کے آلہ پر نجی رہتا ہے۔';
 
   @override
-  String get aiCoachModelDownload => 'AI Model Manager & Download';
+  String get aiCoachModelDownload => 'اے آئی ماڈل مینیجر اور ڈاؤن لوڈ';
 
   @override
-  String get aiCoachSuggestion1 => 'Analyze my recent workout progress';
+  String get aiCoachSuggestion1 => 'میری حالیہ ورزش کی پیشرفت کا تجزیہ کریں۔';
 
   @override
-  String get aiCoachSuggestion2 => 'What are the best alternatives to squats?';
+  String get aiCoachSuggestion2 => 'اسکواٹس کے بہترین متبادل کیا ہیں؟';
 
   @override
-  String get aiCoachSuggestion3 => 'How to improve bicep curl technique?';
+  String get aiCoachSuggestion3 => 'بائسپ کرل تکنیک کو کیسے بہتر بنایا جائے؟';
 
   @override
-  String get aiCoachSuggestion4 => 'Give me optimal recovery advice';
+  String get aiCoachSuggestion4 => 'مجھے بحالی کا بہترین مشورہ دیں۔';
 
   @override
-  String get aiCoachSheetTitle => 'Offline AI Model Manager';
+  String get aiCoachSheetTitle => 'آف لائن AI ماڈل مینیجر';
 
   @override
   String aiCoachDeviceRam(String ram, String rec) {
-    return 'Device RAM: $ram GB (Recommended: $rec)';
+    return 'ڈیوائس ریم: $ram GB (تجویز کردہ: $rec)';
   }
 
   @override
-  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Lightweight · ~0.4 GB)';
+  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (ہلکا وزن · ~0.4 جی بی)';
 
   @override
-  String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
+  String get aiCoachModelLightSubtitle => 'کم RAM والے آلات کے لیے آپٹمائزڈ۔ تیز، موثر جوابات۔';
 
   @override
-  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Advanced · ~1 GB)';
+  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (ایڈوانسڈ · ~1 GB)';
 
   @override
-  String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';
+  String get aiCoachModelAdvSubtitle => '6GB+ RAM والے آلات کے لیے۔ گہری فٹنس استدلال اور منصوبہ بندی۔';
 
   @override
-  String get aiCoachDownloading => 'Downloading...';
+  String get aiCoachDownloading => 'ڈاؤن لوڈ ہو رہا ہے...';
 
   @override
   String aiCoachStartDownload(String model) {
-    return 'Start Download $model';
+    return '$model ڈاؤن لوڈ شروع کریں۔';
   }
 }
