@@ -16057,6 +16057,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Get GymMane Scanner'**
   String get scannerGet;
+
+  /// No description provided for @aiCoachTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Fitora AI Coach'**
+  String get aiCoachTitle;
+
+  /// No description provided for @aiCoachGenerating.
+  ///
+  /// In en, this message translates to:
+  /// **'Generating...'**
+  String get aiCoachGenerating;
+
+  /// No description provided for @aiCoachReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline AI Ready'**
+  String get aiCoachReady;
+
+  /// No description provided for @aiCoachModelManager.
+  ///
+  /// In en, this message translates to:
+  /// **'Model Manager'**
+  String get aiCoachModelManager;
+
+  /// No description provided for @aiCoachDownloadingModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading AI Model ({pct}%)'**
+  String aiCoachDownloadingModel(int pct);
+
+  /// No description provided for @aiCoachHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask about workouts, form, or tips...'**
+  String get aiCoachHint;
+
+  /// No description provided for @aiCoachEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Offline AI Fitness Coach'**
+  String get aiCoachEmptyTitle;
+
+  /// No description provided for @aiCoachEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'100% offline intelligence. Your workout data stays private on your device.'**
+  String get aiCoachEmptyBody;
+
+  /// No description provided for @aiCoachModelDownload.
+  ///
+  /// In en, this message translates to:
+  /// **'AI Model Manager & Download'**
+  String get aiCoachModelDownload;
+
+  /// No description provided for @aiCoachSuggestion1.
+  ///
+  /// In en, this message translates to:
+  /// **'Analyze my recent workout progress'**
+  String get aiCoachSuggestion1;
+
+  /// No description provided for @aiCoachSuggestion2.
+  ///
+  /// In en, this message translates to:
+  /// **'What are the best alternatives to squats?'**
+  String get aiCoachSuggestion2;
+
+  /// No description provided for @aiCoachSuggestion3.
+  ///
+  /// In en, this message translates to:
+  /// **'How to improve bicep curl technique?'**
+  String get aiCoachSuggestion3;
+
+  /// No description provided for @aiCoachSuggestion4.
+  ///
+  /// In en, this message translates to:
+  /// **'Give me optimal recovery advice'**
+  String get aiCoachSuggestion4;
+
+  /// No description provided for @aiCoachSheetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline AI Model Manager'**
+  String get aiCoachSheetTitle;
+
+  /// No description provided for @aiCoachDeviceRam.
+  ///
+  /// In en, this message translates to:
+  /// **'Device RAM: {ram} GB (Recommended: {rec})'**
+  String aiCoachDeviceRam(String ram, String rec);
+
+  /// No description provided for @aiCoachModelLightTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Qwen3.5-0.8B (Lightweight · ~563 MB)'**
+  String get aiCoachModelLightTitle;
+
+  /// No description provided for @aiCoachModelLightSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Optimized for low-RAM devices. Fast, efficient responses.'**
+  String get aiCoachModelLightSubtitle;
+
+  /// No description provided for @aiCoachModelAdvTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Qwen3.5-2B (Advanced · ~1.1 GB)'**
+  String get aiCoachModelAdvTitle;
+
+  /// No description provided for @aiCoachModelAdvSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'For 6GB+ RAM devices. Deeper fitness reasoning & planning.'**
+  String get aiCoachModelAdvSubtitle;
+
+  /// No description provided for @aiCoachDownloading.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading...'**
+  String get aiCoachDownloading;
+
+  /// No description provided for @aiCoachStartDownload.
+  ///
+  /// In en, this message translates to:
+  /// **'Start Download {model}'**
+  String aiCoachStartDownload(String model);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

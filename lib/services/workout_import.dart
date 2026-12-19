@@ -399,7 +399,15 @@ ImportResult _parseJefit(String text, bool isLb) {
     final day = DateTime(int.parse(d.group(1)!), int.parse(d.group(2)!), int.parse(d.group(3)!));
     final id = sessionCol >= 0 ? _cell(row, sessionCol) : '';
     final start = starts[id];
-    final sameDay = start != null && _dayId(start.$1) == _dayId(day);
+    // Unix timestamps may land on the previous/next calendar day depending on
+    // the device timezone (e.g. 18:00 UTC is 00:00 in UTC+6). Still treat it
+    // as the same session when the dates differ by at most one day.
+    final sameDay = start != null &&
+        DateTime(start.$1.year, start.$1.month, start.$1.day)
+                .difference(DateTime(day.year, day.month, day.day))
+                .inDays
+                .abs() <=
+            1;
     final session = sessions.putIfAbsent(
         id.isEmpty ? _dayId(day) : id, () => ParsedSession(sameDay ? start.$1 : day, sameDay ? start.$2 : 0));
     final parsed = ParsedExercise(name, null);

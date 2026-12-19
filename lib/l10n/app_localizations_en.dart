@@ -9121,4 +9121,73 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get scannerGet => 'Get GymMane Scanner';
+
+  @override
+  String get aiCoachTitle => 'Fitora AI Coach';
+
+  @override
+  String get aiCoachGenerating => 'Generating...';
+
+  @override
+  String get aiCoachReady => 'Offline AI Ready';
+
+  @override
+  String get aiCoachModelManager => 'Model Manager';
+
+  @override
+  String aiCoachDownloadingModel(int pct) {
+    return 'Downloading AI Model ($pct%)';
+  }
+
+  @override
+  String get aiCoachHint => 'Ask about workouts, form, or tips...';
+
+  @override
+  String get aiCoachEmptyTitle => 'Your Offline AI Fitness Coach';
+
+  @override
+  String get aiCoachEmptyBody => '100% offline intelligence. Your workout data stays private on your device.';
+
+  @override
+  String get aiCoachModelDownload => 'AI Model Manager & Download';
+
+  @override
+  String get aiCoachSuggestion1 => 'Analyze my recent workout progress';
+
+  @override
+  String get aiCoachSuggestion2 => 'What are the best alternatives to squats?';
+
+  @override
+  String get aiCoachSuggestion3 => 'How to improve bicep curl technique?';
+
+  @override
+  String get aiCoachSuggestion4 => 'Give me optimal recovery advice';
+
+  @override
+  String get aiCoachSheetTitle => 'Offline AI Model Manager';
+
+  @override
+  String aiCoachDeviceRam(String ram, String rec) {
+    return 'Device RAM: $ram GB (Recommended: $rec)';
+  }
+
+  @override
+  String get aiCoachModelLightTitle => 'Qwen3.5-0.8B (Lightweight · ~563 MB)';
+
+  @override
+  String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
+
+  @override
+  String get aiCoachModelAdvTitle => 'Qwen3.5-2B (Advanced · ~1.1 GB)';
+
+  @override
+  String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';
+
+  @override
+  String get aiCoachDownloading => 'Downloading...';
+
+  @override
+  String aiCoachStartDownload(String model) {
+    return 'Start Download $model';
+  }
 }

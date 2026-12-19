@@ -9138,4 +9138,73 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get scannerGet => 'Get GymMane Scanner';
+
+  @override
+  String get aiCoachTitle => 'ফিটোরা এআই কোচ';
+
+  @override
+  String get aiCoachGenerating => 'চিন্তা করছে...';
+
+  @override
+  String get aiCoachReady => 'অফলাইন এআই প্রস্তুত';
+
+  @override
+  String get aiCoachModelManager => 'মডেল ম্যানেজার';
+
+  @override
+  String aiCoachDownloadingModel(int pct) {
+    return 'এআই মডেল ডাউনলোড হচ্ছে ($pct%)';
+  }
+
+  @override
+  String get aiCoachHint => 'ব্যায়াম বা ফিটনেস নিয়ে প্রশ্ন করুন...';
+
+  @override
+  String get aiCoachEmptyTitle => 'আপনার অফলাইন এআই ফিটনেস কোচ';
+
+  @override
+  String get aiCoachEmptyBody => '১০০% অফলাইনে প্রশ্ন করুন। আপনার ওয়ার্কআউট ডাটা ডিভাইসের ভেতরেই সুরক্ষিত।';
+
+  @override
+  String get aiCoachModelDownload => 'মডেল ম্যানেজার / ডাউনলোড';
+
+  @override
+  String get aiCoachSuggestion1 => 'আমার ট্রেনিং প্রগ্রেস অ্যানালাইসিস করো';
+
+  @override
+  String get aiCoachSuggestion2 => 'স্কোয়াটের বদলে সেরা বিকল্প এক্সারসাইজ কী?';
+
+  @override
+  String get aiCoachSuggestion3 => 'বাইসেপ দ্রুত বাড়ানোর সঠিক ফর্ম বলো';
+
+  @override
+  String get aiCoachSuggestion4 => 'ওয়ার্কআউট শেষে রিকভারির সেরা টিপস দাও';
+
+  @override
+  String get aiCoachSheetTitle => 'অফলাইন এআই মডেল ম্যানেজার';
+
+  @override
+  String aiCoachDeviceRam(String ram, String rec) {
+    return 'ডিভাইস র‍্যাম: $ram GB (পছন্দনীয়: $rec)';
+  }
+
+  @override
+  String get aiCoachModelLightTitle => 'Qwen3.5-0.8B (হালকা · ~৫৬৩ MB)';
+
+  @override
+  String get aiCoachModelLightSubtitle => 'কম র‍্যামের জন্য উপযোগী। দ্রুত রেসপন্স ও ফিটনেস গাইডেন্স।';
+
+  @override
+  String get aiCoachModelAdvTitle => 'Qwen3.5-2B (অ্যাডভান্সড · ~১.১ GB)';
+
+  @override
+  String get aiCoachModelAdvSubtitle => 'উচ্চ র‍্যামের ডিভাইসের জন্য উপযোগী। গভীরতম বিশ্লেষণ ও পরিকল্পনা।';
+
+  @override
+  String get aiCoachDownloading => 'ডাউনলোড হচ্ছে...';
+
+  @override
+  String aiCoachStartDownload(String model) {
+    return '$model মডেল ডাউনলোড শুরু করুন';
+  }
 }

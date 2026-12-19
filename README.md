@@ -30,6 +30,18 @@ Developed & Published by **IT Amadersomaj Inc.**
 
 ---
 
+## 📸 Screenshots
+
+| Home | Progress | Train | Session |
+| --- | --- | --- | --- |
+| ![Home](docs/screenshots/01-home.png) | ![Progress](docs/screenshots/02-progress.png) | ![Train](docs/screenshots/03-train.png) | ![Session](docs/screenshots/04-session.png) |
+
+| History | Exercise Library | Routines | Nutrition |
+| --- | --- | --- | --- |
+| ![History](docs/screenshots/05-history.png) | ![Library](docs/screenshots/06-library.png) | ![Routines](docs/screenshots/07-routines.png) | ![Nutrition](docs/screenshots/13-nutrition.png) |
+
+---
+
 ## 🚀 Highlights & Features
 
 ### 🤖 100% Offline Local AI Fitness Coach

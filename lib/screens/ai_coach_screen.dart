@@ -87,7 +87,6 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
   @override
   Widget build(BuildContext context) {
     final gc = context.gc;
-    final isBangla = appLanguage == 'bn';
     final messages = AiCoachService.instance.messages;
     final isGenerating = AiCoachService.instance.isGenerating;
     final isDownloading = AiCoachService.instance.isDownloading;
@@ -122,7 +121,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          isBangla ? 'ফিটোরা এআই কোচ' : 'Fitora AI Coach',
+                          t.aiCoachTitle,
                           style: AppTheme.f(17, weight: FontWeight.w800, color: gc.text),
                         ),
                         Row(
@@ -137,9 +136,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
                             ),
                             const SizedBox(width: 5),
                             Text(
-                              isGenerating
-                                  ? (isBangla ? 'চিন্তা করছে...' : 'Generating...')
-                                  : (isBangla ? 'অফলাইন এআই প্রস্তুত' : 'Offline AI Ready'),
+                              isGenerating ? t.aiCoachGenerating : t.aiCoachReady,
                               style: AppTheme.s(11, weight: FontWeight.w600, color: gc.textSecondary),
                             ),
                           ],
@@ -149,7 +146,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
                   ),
                   IconButton(
                     icon: Icon(PhosphorIconsRegular.downloadSimple, size: 22, color: gc.accent),
-                    tooltip: isBangla ? 'মডেল ম্যানেজার' : 'Model Manager',
+                    tooltip: t.aiCoachModelManager,
                     onPressed: _showModelManagerSheet,
                   ),
                   IconButton(
@@ -178,9 +175,8 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            isBangla
-                                ? 'এআই মডেল ডাউনলোড হচ্ছে (${(AiCoachService.instance.downloadProgress * 100).toInt()}%)'
-                                : 'Downloading AI Model (${(AiCoachService.instance.downloadProgress * 100).toInt()}%)',
+                            t.aiCoachDownloadingModel(
+                                (AiCoachService.instance.downloadProgress * 100).toInt()),
                             style: AppTheme.f(12.5, weight: FontWeight.w700, color: gc.text),
                           ),
                           const SizedBox(height: 4),
@@ -208,7 +204,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
             // Main Chat List or Empty Placeholder
             Expanded(
               child: messages.isEmpty
-                  ? _buildEmptyState(gc, isBangla)
+                  ? _buildEmptyState(gc)
                   : ListView.builder(
                       controller: _scrollController,
                       padding: const EdgeInsets.all(16),
@@ -236,7 +232,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
                       onSubmitted: _handleSend,
                       style: AppTheme.f(14, weight: FontWeight.w600, color: gc.text),
                       decoration: InputDecoration(
-                        hintText: isBangla ? 'ব্যায়াম বা ফিটনেস নিয়ে প্রশ্ন করুন...' : 'Ask about workouts, form, or tips...',
+                        hintText: t.aiCoachHint,
                         hintStyle: AppTheme.s(13, color: gc.textTertiary),
                         border: InputBorder.none,
                         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
@@ -266,20 +262,13 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
     );
   }
 
-  Widget _buildEmptyState(GymColors gc, bool isBangla) {
-    final suggestions = isBangla
-        ? [
-            'আমার ট্রেনিং প্রগ্রেস অ্যানালাইসিস করো',
-            'স্কোয়াটের বদলে সেরা বিকল্প এক্সারসাইজ কী?',
-            'বাইসেপ দ্রুত বাড়ানোর সঠিক ফর্ম বলো',
-            'ওয়ার্কআউট শেষে রিকভারির সেরা টিপস দাও',
-          ]
-        : [
-            'Analyze my recent workout progress',
-            'What are the best alternatives to squats?',
-            'How to improve bicep curl technique?',
-            'Give me optimal recovery advice',
-          ];
+  Widget _buildEmptyState(GymColors gc) {
+    final suggestions = [
+      t.aiCoachSuggestion1,
+      t.aiCoachSuggestion2,
+      t.aiCoachSuggestion3,
+      t.aiCoachSuggestion4,
+    ];
 
     return SingleChildScrollView(
       padding: const EdgeInsets.all(20),
@@ -297,15 +286,13 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
           ),
           const SizedBox(height: 14),
           Text(
-            isBangla ? 'আপনার অফলাইন এআই ফিটনেস কোচ' : 'Your Offline AI Fitness Coach',
+            t.aiCoachEmptyTitle,
             textAlign: TextAlign.center,
             style: AppTheme.f(19, weight: FontWeight.w800, color: gc.text),
           ),
           const SizedBox(height: 6),
           Text(
-            isBangla
-                ? '১০০% অফলাইনে প্রশ্ন করুন। আপনার ওয়ার্কআউট ডাটা ডিভাইসের ভেতরেই সুরক্ষিত।'
-                : '100% offline intelligence. Your workout data stays private on your device.',
+            t.aiCoachEmptyBody,
             textAlign: TextAlign.center,
             style: AppTheme.s(12.5, color: gc.textSecondary),
           ),
@@ -326,7 +313,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
                   Icon(PhosphorIconsRegular.downloadSimple, size: 18, color: gc.accent),
                   const SizedBox(width: 8),
                   Text(
-                    isBangla ? 'মডেল ম্যানেজার / ডাউনলোড' : 'AI Model Manager & Download',
+                    t.aiCoachModelDownload,
                     style: AppTheme.f(12.5, weight: FontWeight.w700, color: gc.accent),
                   ),
                 ],
@@ -403,7 +390,6 @@ class _ModelManagerSheetState extends State<_ModelManagerSheet> {
   @override
   Widget build(BuildContext context) {
     final gc = context.gc;
-    final isBangla = appLanguage == 'bn';
     final recommended = AiCoachService.instance.recommendedModel;
     final selected = AiCoachService.instance.selectedModel;
     final isDownloading = AiCoachService.instance.isDownloading;
@@ -435,7 +421,7 @@ class _ModelManagerSheetState extends State<_ModelManagerSheet> {
               const SizedBox(width: 10),
               Expanded(
                 child: Text(
-                  isBangla ? 'অফলাইন এআই মডেল ম্যানেজার' : 'Offline AI Model Manager',
+                  t.aiCoachSheetTitle,
                   style: AppTheme.f(17, weight: FontWeight.w800, color: gc.text),
                 ),
               ),
@@ -456,9 +442,7 @@ class _ModelManagerSheetState extends State<_ModelManagerSheet> {
                 const SizedBox(width: 10),
                 Expanded(
                   child: Text(
-                    isBangla
-                        ? 'ডিভাইস র‍্যাম: ${AiCoachService.instance.totalRamGb.toStringAsFixed(1)} GB (পছন্দনীয়: $recommended)'
-                        : 'Device RAM: ${AiCoachService.instance.totalRamGb.toStringAsFixed(1)} GB (Recommended: $recommended)',
+                    t.aiCoachDeviceRam(AiCoachService.instance.totalRamGb.toStringAsFixed(1), recommended),
                     style: AppTheme.f(12.5, weight: FontWeight.w600, color: gc.textSecondary),
                   ),
                 ),
@@ -470,26 +454,20 @@ class _ModelManagerSheetState extends State<_ModelManagerSheet> {
           // Option 1: Qwen3.5-0.8B
           _buildModelCard(
             gc,
-            title: 'Qwen3.5-0.8B (Lightweight · ~563 MB)',
-            subtitle: isBangla
-                ? 'কম র‍্যামের জন্য উপযোগী। দ্রুত রেসপন্স ও ফিটনেস গাইডেন্স।'
-                : 'Optimized for low-RAM devices. Fast, efficient responses.',
+            title: t.aiCoachModelLightTitle,
+            subtitle: t.aiCoachModelLightSubtitle,
             modelKey: 'Qwen3.5-0.8B',
             selected: selected == 'Qwen3.5-0.8B',
-            isBangla: isBangla,
           ),
           const SizedBox(height: 10),
 
           // Option 2: Qwen3.5-2B
           _buildModelCard(
             gc,
-            title: 'Qwen3.5-2B (Advanced · ~1.1 GB)',
-            subtitle: isBangla
-                ? 'উচ্চ র‍্যামের ডিভাইসের জন্য উপযোগী। গভীরতম বিশ্লেষণ ও পরিকল্পনা।'
-                : 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.',
+            title: t.aiCoachModelAdvTitle,
+            subtitle: t.aiCoachModelAdvSubtitle,
             modelKey: 'Qwen3.5-2B',
             selected: selected == 'Qwen3.5-2B',
-            isBangla: isBangla,
           ),
           const SizedBox(height: 20),
 
@@ -508,9 +486,7 @@ class _ModelManagerSheetState extends State<_ModelManagerSheet> {
                     AiCoachService.instance.downloadModel(selected);
                   },
             child: Text(
-              isDownloading
-                  ? (isBangla ? 'ডাউনলোড হচ্ছে...' : 'Downloading...')
-                  : (isBangla ? '$selected মডেল ডাউনলোড শুরু করুন' : 'Start Download $selected'),
+              isDownloading ? t.aiCoachDownloading : t.aiCoachStartDownload(selected),
               style: AppTheme.f(14.5, weight: FontWeight.w800),
             ),
           ),
@@ -525,7 +501,6 @@ class _ModelManagerSheetState extends State<_ModelManagerSheet> {
     required String subtitle,
     required String modelKey,
     required bool selected,
-    required bool isBangla,
   }) {
     return GestureDetector(
       onTap: () {
