@@ -22,7 +22,7 @@ jobs:
     name: Web app
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag || github.ref }}
 
@@ -36,7 +36,7 @@ jobs:
 
       - run: flutter build web --wasm --release --no-web-resources-cdn --pwa-strategy=none
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: web
           path: build/web
@@ -53,7 +53,7 @@ jobs:
           - { os: macos-latest, name: macos-arm64, exe: gymmane-server }
           - { os: windows-latest, name: windows-x64, exe: gymmane-server.exe }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag || github.ref }}
 
@@ -68,7 +68,7 @@ jobs:
           dart test
           dart compile exe bin/server.dart -o ${{ matrix.exe }}
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: web
           path: package/gymmane/web
@@ -90,7 +90,7 @@ jobs:
 
       - name: Keep the files (test run)
         if: inputs.tag == ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: gymmane-selfhost-${{ matrix.name }}
           path: gymmane-selfhost-${{ matrix.name }}.*
@@ -106,15 +106,15 @@ jobs:
     name: Docker image
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag || github.ref }}
 
-      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-qemu-action@v4
 
-      - uses: docker/setup-buildx-action@v3
+      - uses: docker/setup-buildx-action@v4
 
-      - uses: docker/login-action@v3
+      - uses: docker/login-action@v4
         if: inputs.tag != ''
         with:
           registry: ghcr.io
@@ -129,7 +129,7 @@ jobs:
         env:
           TAG: ${{ inputs.tag || 'test' }}
 
-      - uses: docker/build-push-action@v6
+      - uses: docker/build-push-action@v7
         with:
           context: .
           platforms: linux/amd64,linux/arm64
