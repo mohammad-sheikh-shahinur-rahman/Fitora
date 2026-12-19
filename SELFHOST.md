@@ -1,6 +1,6 @@
 <div align="center">
 
-# GymMane on your own server
+# Fitora on your own server
 
 The whole app in any browser at home, laid out for a big screen.<br/>
 Your data stays in one folder on your machine. No account, no cloud.
@@ -13,7 +13,7 @@ Your data stays in one folder on your machine. No account, no cloud.
 
 1. **Install it** on a machine that stays on: a NAS, a home server, a Raspberry Pi or your PC.
 2. **Open the address** it gives you, like `http://192.168.1.20:8080`, from any browser at home.
-3. **Optional:** share data with the GymMane phone app through Syncthing ([how](#phone-app)).
+3. **Optional:** share data with the Fitora phone app through Syncthing ([how](#phone-app)).
 
 The phone app stays exactly as it is, with no internet permission at all.
 
@@ -33,7 +33,7 @@ The phone app stays exactly as it is, with no internet permission at all.
 ## Linux, Raspberry Pi and macOS
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/InlitX/GymMane/main/selfhost/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/Fitora/main/selfhost/install.sh | sh
 ```
 
 It asks a few questions, each with a default, so you can press Enter all the way: Docker or not,
@@ -58,7 +58,7 @@ address and the password. GymMane starts again by itself after a reboot.
 In PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/InlitX/GymMane/main/selfhost/install.ps1 | iex
+irm https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/Fitora/main/selfhost/install.ps1 | iex
 ```
 
 Same questions as on Linux. As administrator it starts with Windows and opens the firewall port;
@@ -71,7 +71,7 @@ without admin it starts when you log in.
 In the shell of your node (Datacenter › your node › Shell):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/InlitX/GymMane/main/selfhost/proxmox.sh | sh
+curl -fsSL https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/Fitora/main/selfhost/proxmox.sh | sh
 ```
 
 It creates a small Debian container called `gymmane` (1 core, 512 MB, 2 GB), installs GymMane in it
@@ -96,7 +96,7 @@ Set any of these before `sh`:
 | `GYMMANE_CTID` | next free | Container ID |
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/InlitX/GymMane/main/selfhost/proxmox.sh | GYMMANE_IP=192.168.1.50/24,gw=192.168.1.1 sh
+curl -fsSL https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/Fitora/main/selfhost/proxmox.sh | GYMMANE_IP=192.168.1.50/24,gw=192.168.1.1 sh
 ```
 
 </details>
@@ -104,9 +104,9 @@ curl -fsSL https://raw.githubusercontent.com/InlitX/GymMane/main/selfhost/proxmo
 ## Unraid
 
 1. Docker tab › **Add Container** › Template: paste
-   `https://raw.githubusercontent.com/InlitX/GymMane/main/selfhost/unraid/gymmane.xml` and press Enter.
+   `https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/Fitora/main/selfhost/unraid/gymmane.xml` and press Enter.
 2. Set a password (8 or more characters) and, if you like, the names of the people who will use it.
-3. **Apply**, then open it from the GymMane icon › WebUI.
+3. **Apply**, then open it from the Fitora icon › WebUI.
 
 Your data goes to `/mnt/user/appdata/gymmane`. **Update:** from the Docker tab, like any other app.
 
@@ -146,7 +146,7 @@ With Compose:
 
 ```sh
 mkdir -p gymmane/gymmane-data/sync && cd gymmane
-curl -fsSLO https://raw.githubusercontent.com/InlitX/GymMane/main/compose.yaml
+curl -fsSLO https://raw.githubusercontent.com/mohammad-sheikh-shahinur-rahman/Fitora/main/compose.yaml
 echo "GYMMANE_PASSWORD=pick-something-long" > .env
 docker compose up -d gymmane
 ```

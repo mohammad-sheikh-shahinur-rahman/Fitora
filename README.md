@@ -12,21 +12,21 @@ Developed & Published by **IT Amadersomaj Inc.**
 <br/>
 
 <p>
+  <a href="https://github.com/mohammad-sheikh-shahinur-rahman/Fitora/releases/latest">
+    <img alt="Download APK" src="https://img.shields.io/badge/Download-APK%20v1.0.1-C4EE00?style=for-the-badge&logo=android&logoColor=12161C" />
+  </a>
+  <img alt="Release" src="https://img.shields.io/github/v/release/mohammad-sheikh-shahinur-rahman/Fitora?style=for-the-badge&logo=github&color=84CC16" />
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-12161C?style=for-the-badge&logo=android&logoColor=C4EE00" />
-  <img alt="Flutter 3.x" src="https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img alt="Flutter 3.41+" src="https://img.shields.io/badge/Flutter-3.41%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img alt="Local AI LLM" src="https://img.shields.io/badge/AI-On--Device%20GGUF-C4EE00?style=for-the-badge&logo=cpu&logoColor=black" />
   <img alt="100% Offline" src="https://img.shields.io/badge/Data-100%25%20Offline-84CC16?style=for-the-badge" />
   <img alt="Bangla Localization" src="https://img.shields.io/badge/Language-Bangla%20%26%2020%2B%20Locales-006A4E?style=for-the-badge" />
   <img alt="License GPLv3" src="https://img.shields.io/badge/License-GPLv3-FF3D00?style=for-the-badge&logo=gnu&logoColor=white" />
 </p>
 
+**English** · [বাংলা](README.bn.md) · [Español](docs/readme/README.es.md) · [Italiano](docs/readme/README.it.md) · [中文](docs/readme/README.zh.md)
+
 </div>
-
----
-
-## 🌟 Overview
-
-**Fitora** is a premium, open-source, privacy-first mobile fitness intelligence system. It combines interactive body-map workout logging, real-time rest timers, progress analytics, nutrition tracking, and an **On-Device Local AI Fitness Coach**—all running 100% offline on your phone with zero cloud tracking, zero ads, and zero subscriptions.
 
 ---
 
@@ -42,10 +42,16 @@ Developed & Published by **IT Amadersomaj Inc.**
 
 ---
 
+## 🌟 Overview
+
+**Fitora** is a premium, open-source, privacy-first mobile fitness intelligence system. It combines interactive body-map workout logging, real-time rest timers, progress analytics, nutrition tracking, and an **On-Device Local AI Fitness Coach**—all running 100% offline on your phone with zero cloud tracking, zero ads, and zero subscriptions.
+
+---
+
 ## 🚀 Highlights & Features
 
 ### 🤖 100% Offline Local AI Fitness Coach
-- **On-Device Local LLM Engine**: Powered by quantized GGUF models (`Qwen3.5-0.8B` for 4GB RAM devices and `Qwen3.5-2B Q4_K_M` for 6GB+ RAM devices) via native C++/NDK `llama.cpp` runner.
+- **On-Device Local LLM Engine**: Powered by quantized GGUF models (`Qwen2.5-0.5B` for 4GB RAM devices and `Qwen2.5-1.5B Q4_K_M` for 6GB+ RAM devices) via native C++/NDK `llama.cpp` runner.
 - **Zero Cloud & Zero API Keys**: Runs 100% on your device's CPU/GPU. No internet connection or API keys required.
 - **Grounded Context Intelligence**: Analyzes your workout history, current streak, body stats, and exercise catalog to provide personalized training, form, and recovery advice.
 - **Background Downloader**: Android `DownloadManager` integration downloads model files in the background even if you exit the app.
@@ -64,6 +70,9 @@ Developed & Published by **IT Amadersomaj Inc.**
 - **Muscle Recovery Map**: Visual indication of trained muscles vs. fully recovered muscle groups.
 - **Body & Progress Timeline**: Track body weight, 10+ body measurements, and progress photos over time.
 
+### 🥗 Nutrition Tracking
+- Meals, macros, fasting & Ramadan mode, food library, supplement streaks, and AI-assisted food entry.
+
 ### 🌐 100% Localization & Multilingual Support
 - **1-Click Bangla (বাংলা) Localization**: Complete translation for every UI screen, 470+ exercise names, and step-by-step technique guides in clear, natural Bangla.
 - **20+ Global Locales**: English, Bangla, Spanish, German, French, Arabic, Hindi, Japanese, Italian, Portuguese, and more.
@@ -71,6 +80,17 @@ Developed & Published by **IT Amadersomaj Inc.**
 ### 🔒 Complete Privacy & Data Ownership
 - **100% Offline Storage**: All training data is stored locally in device storage.
 - **Import & Export**: Support for CSV exports, PDF reports, ZIP backups, and imports from Hevy, Strong, Liftosaur, FitNotes, and JEFIT.
+
+---
+
+## 📥 Download & Install
+
+- **Android APK (recommended):** grab the build for your device ABI from the [latest release](https://github.com/mohammad-sheikh-shahinur-rahman/Fitora/releases/latest)
+  - `Fitora-arm64-v8a.apk` — most modern phones
+  - `Fitora-armeabi-v7a.apk` — older 32-bit devices
+  - `Fitora-x86_64.apk` — emulators and x86 devices
+- **Verify downloads:** every release ships with a `SHA256SUMS.txt` file.
+- **Build from source:** see [Building & Running from Source](#-building--running-from-source).
 
 ---
 
@@ -87,12 +107,14 @@ Fitora Project Architecture
 └── Native Platforms: Android (Kotlin), iOS (Swift), Wear OS
 ```
 
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for a deeper architectural overview and data-flow diagrams.
+
 ---
 
 ## 💻 Building & Running from Source
 
 ### Prerequisites
-- [Flutter SDK](https://docs.flutter.dev/get-started/install) (3.24+ recommended)
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) (3.41+ recommended)
 - [Android Studio](https://developer.android.com/studio) / Android NDK 25+
 - Java JDK 17+
 
@@ -116,6 +138,54 @@ flutter run -d android
 flutter build apk --release --split-per-abi
 ```
 
+### Tests & Quality
+
+```bash
+flutter analyze
+flutter test
+cd server && dart pub get && dart test
+```
+
+---
+
+## 📚 Documentation
+
+- [Architecture Overview](docs/ARCHITECTURE.md)
+- [AI Models & On-Device Engine](docs/AI_MODELS.md)
+- [Self-Hosting Server](SELFHOST.md)
+- [Wear OS Companion](WEAR.md)
+- [Translating Fitora](TRANSLATING.md)
+- [Changelog](CHANGELOG.md) · [Release Notes](RELEASE_NOTES.md)
+- [Contributing](CONTRIBUTING.md) · [Credits](CREDITS.md)
+
+---
+
+## 🗺️ Roadmap
+
+- [x] 100% offline local AI coach with on-device GGUF models
+- [x] Full Bangla localization for UI, exercises, and AI answers
+- [x] Wear OS companion, widgets, quick tiles, and NFC gym pass
+- [x] Self-hosted sync server and import/export tooling
+- [ ] Complete community translations for all 20+ locales
+- [ ] F-Droid and Play Store distribution polish
+- [ ] Expanded automated test coverage and accessibility audit
+
+---
+
+## ❓ FAQ
+
+**Does Fitora need an internet connection?**  
+No. Core tracking, analytics, nutrition, and AI coaching work fully offline. The app only uses the network if you choose to download an AI model or sync with your own self-hosted server.
+
+**Where is my data stored?**  
+Locally on your device. You can export a ZIP backup, CSV, or PDF at any time.
+
+**Which AI model should I download?**  
+On 4GB RAM devices choose `Qwen2.5-0.5B` (lightweight, faster). On 6GB+ RAM devices choose `Qwen2.5-1.5B` for deeper reasoning.
+
+**Is Fitora really free?**  
+Yes. It is free and open source under GPL-3.0 with Additional Terms—no ads, no subscriptions, no accounts.
+
 ---
 
 ## 📄 License & Credits
@@ -129,5 +199,7 @@ flutter build apk --release --split-per-abi
 ---
 
 <div align="center">
+
 <sub>Developed & Maintained with ❤️ by <b>IT Amadersomaj Inc.</b></sub>
+
 </div>

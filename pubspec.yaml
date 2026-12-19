@@ -1,7 +1,7 @@
 name: fitora
 description: "Fitora — Fitness tracking, refined. Offline, ad-free fitness tracker by IT Amadersomaj Inc."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.11.5

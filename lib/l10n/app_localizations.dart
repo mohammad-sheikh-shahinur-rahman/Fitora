@@ -16151,7 +16151,7 @@ abstract class AppLocalizations {
   /// No description provided for @aiCoachModelLightTitle.
   ///
   /// In en, this message translates to:
-  /// **'Qwen3.5-0.8B (Lightweight · ~563 MB)'**
+  /// **'Qwen2.5-0.5B (Lightweight · ~0.4 GB)'**
   String get aiCoachModelLightTitle;
 
   /// No description provided for @aiCoachModelLightSubtitle.
@@ -16163,7 +16163,7 @@ abstract class AppLocalizations {
   /// No description provided for @aiCoachModelAdvTitle.
   ///
   /// In en, this message translates to:
-  /// **'Qwen3.5-2B (Advanced · ~1.1 GB)'**
+  /// **'Qwen2.5-1.5B (Advanced · ~1 GB)'**
   String get aiCoachModelAdvTitle;
 
   /// No description provided for @aiCoachModelAdvSubtitle.

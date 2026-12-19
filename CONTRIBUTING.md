@@ -1,6 +1,6 @@
 <div align="center">
 
-# Contributing to GymMane
+# Contributing to Fitora
 
 </div>
 
@@ -29,13 +29,13 @@ person who claimed it is assigned automatically (the maintainer can also pick
 someone directly), and later claims on an approved, unassigned issue are assigned
 straight away. If an issue is not approved, it won't be worked on.
 
-GymMane is made by a student, so reviews can take a while. Thanks for your patience!
+Fitora is maintained by a small team, so reviews can take a while. Thanks for your patience!
 
 ## Two rules that never bend
 
 1. **No accounts, no logins, no remote user data.** Ever.
 2. **No network.** The app has no `INTERNET` permission and no analytics, and it
-   stays that way. A feature that needs a server is a feature GymMane won't have.
+   stays that way. A feature that needs a server is a feature Fitora won't have.
 
 Anything that keeps working on a phone in flight mode is fair game.
 
@@ -43,11 +43,22 @@ Anything that keeps working on a phone in flight mode is fair game.
 
 ```bash
 flutter pub get
-flutter test          # 350+ tests, all of them should pass
+flutter gen-l10n     # regenerate localization strings after editing .arb files
+flutter analyze      # must report zero issues
+flutter test         # 1200+ tests, all of them should pass
 flutter run
 ```
 
-Requires Flutter 3.41+ (Dart 3.11+). Android only for now.
+Server tests:
+
+```bash
+cd server
+dart pub get
+dart test
+```
+
+Requires Flutter 3.41+ (Dart 3.11+). Android is the primary target; Wear OS,
+web, and the self-hosted server live in `wear/`, `lib/wear/`, and `server/`.
 
 ## Where things live
 
@@ -58,7 +69,7 @@ lib/
 ├── l10n/         ARB translations + generated strings
 ├── models/       plain data classes (exercise, workout, profile…)
 ├── screens/      one file per screen
-├── services/     storage, backup/import, alarms, home-screen widgets
+├── services/     storage, backup/import, alarms, home-screen widgets, AI coach
 ├── state/        FitState, split by area (settings, library, stats, workout…)
 ├── theme/        colours and text styles
 └── widgets/      shared UI pieces
@@ -72,35 +83,14 @@ exercise by the name another app gives it — one line per exercise, add yours t
 is split across `part` files by area, so you can work on statistics without
 scrolling past the rest of the app. `fit` is its one global instance.
 
+For a deeper tour, read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## House style
 
 - **No comments.** Names and structure carry the meaning; the reason for a
   change goes in the commit message, not in the file.
 - Text the user can read **always** goes through `t.<key>` and an ARB entry —
   never a literal in a widget. A test enforces this.
-- Prefer small widgets and pure functions. Statistics must be computed from real
-  logged sets, never estimated or faked.
-- Run `dart format` before pushing, keep `flutter analyze` clean.
-
-## Tests
-
-Add a test with your change. The suite is plain `flutter_test` and fast:
-
-```bash
-flutter test                        # everything
-flutter test test/session_test.dart # one file
-```
-
-## Pull requests
-
-- One topic per pull request.
-- Say what changed and why, and add a screenshot for anything visual.
-- By contributing you agree your work ships under the project's
-  [GPL-3.0 license](LICENSE).
-
-## Using AI tools
-
-You can use AI, just use it responsibly. If you made something with it, please
-review it before sending anything.
-
-Pull requests with an AI or an agent as co-author will never be accepted.
+- Keep new user-facing strings in `lib/l10n/app_en.arb` and `app_bn.arb` at
+  minimum, then run `flutter gen-l10n`.
+- Run `flutter analyze` and `flutter test` before opening a pull request.

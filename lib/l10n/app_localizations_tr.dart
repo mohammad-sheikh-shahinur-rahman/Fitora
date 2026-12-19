@@ -9196,13 +9196,13 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get aiCoachModelLightTitle => 'Qwen3.5-0.8B (Lightweight · ~563 MB)';
+  String get aiCoachModelLightTitle => 'Qwen2.5-0.5B (Lightweight · ~0.4 GB)';
 
   @override
   String get aiCoachModelLightSubtitle => 'Optimized for low-RAM devices. Fast, efficient responses.';
 
   @override
-  String get aiCoachModelAdvTitle => 'Qwen3.5-2B (Advanced · ~1.1 GB)';
+  String get aiCoachModelAdvTitle => 'Qwen2.5-1.5B (Advanced · ~1 GB)';
 
   @override
   String get aiCoachModelAdvSubtitle => 'For 6GB+ RAM devices. Deeper fitness reasoning & planning.';

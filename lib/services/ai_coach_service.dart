@@ -38,10 +38,10 @@ class AiCoachService {
   double _totalRamGb = 4.0;
   double get totalRamGb => _totalRamGb;
 
-  String _recommendedModel = 'Qwen3.5-0.8B';
+  String _recommendedModel = 'Qwen2.5-0.5B';
   String get recommendedModel => _recommendedModel;
 
-  String _selectedModel = 'Qwen3.5-0.8B';
+  String _selectedModel = 'Qwen2.5-0.5B';
   String get selectedModel => _selectedModel;
 
   final _streamController = StreamController<String>.broadcast();
@@ -55,7 +55,7 @@ class AiCoachService {
       final ramInfo = await _methodChannel.invokeMapMethod<String, dynamic>('getDeviceRam');
       if (ramInfo != null) {
         _totalRamGb = (ramInfo['totalRamGb'] as num?)?.toDouble() ?? 4.0;
-        _recommendedModel = (ramInfo['recommendedModel'] as String?) ?? 'Qwen3.5-0.8B';
+        _recommendedModel = (ramInfo['recommendedModel'] as String?) ?? 'Qwen2.5-0.5B';
         _selectedModel = _recommendedModel;
       }
     } catch (_) {}
@@ -97,8 +97,8 @@ class AiCoachService {
     _isDownloading = true;
     _downloadProgress = 0.0;
 
-    final is2B = modelName.contains('2B');
-    final url = is2B
+    final isAdvanced = modelName.contains('1.5B') || modelName.contains('2B');
+    final url = isAdvanced
         ? 'https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf'
         : 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf';
 

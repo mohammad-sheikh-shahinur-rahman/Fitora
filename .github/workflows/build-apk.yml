@@ -3,6 +3,8 @@ name: Build & Release
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       tag:
@@ -51,6 +53,12 @@ jobs:
 
       - name: Test
         run: flutter test
+
+      - name: Test server
+        working-directory: server
+        run: |
+          dart pub get
+          dart test
 
       # ABI splits keep each APK small instead of one fat APK.
       - name: Build split APKs

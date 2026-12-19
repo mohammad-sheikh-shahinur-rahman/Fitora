@@ -2816,10 +2816,12 @@
   "aiCoachSuggestion4": "Give me optimal recovery advice",
   "aiCoachSheetTitle": "Offline AI Model Manager",
   "aiCoachDeviceRam": "Device RAM: {ram} GB (Recommended: {rec})",
-  "aiCoachModelLightTitle": "Qwen3.5-0.8B (Lightweight · ~563 MB)",
+  "aiCoachModelLightTitle": "Qwen2.5-0.5B (Lightweight · ~0.4 GB)",
   "aiCoachModelLightSubtitle": "Optimized for low-RAM devices. Fast, efficient responses.",
-  "aiCoachModelAdvTitle": "Qwen3.5-2B (Advanced · ~1.1 GB)",
+  "aiCoachModelAdvTitle": "Qwen2.5-1.5B (Advanced · ~1 GB)",
   "aiCoachModelAdvSubtitle": "For 6GB+ RAM devices. Deeper fitness reasoning & planning.",
   "aiCoachDownloading": "Downloading...",
-  "aiCoachStartDownload": "Start Download {model}"
+  "aiCoachStartDownload": "Start Download {model}",
+  "appTagline": "Fitness tracking, refined.",
+  "publisherLabel": "Publisher"
 }

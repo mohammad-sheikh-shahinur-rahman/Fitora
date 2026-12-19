@@ -34,17 +34,20 @@ class AiCoachEngine(private val context: Context) {
         }
 
     val recommendedModel: String
-        get() = if (totalRamGb >= 5.5f) "Qwen3.5-2B" else "Qwen3.5-0.8B"
+        get() = if (totalRamGb >= 5.5f) "Qwen2.5-1.5B" else "Qwen2.5-0.5B"
+
+    private fun isAdvancedModel(modelName: String): Boolean =
+        modelName.contains("1.5B", ignoreCase = true) || modelName.contains("2B", ignoreCase = true)
 
     fun getModelFile(modelName: String): File {
         val modelsDir = File(context.filesDir, "models")
         if (!modelsDir.exists()) {
             modelsDir.mkdirs()
         }
-        val filename = if (modelName.contains("2B", ignoreCase = true)) {
-            "qwen3.5-2b-q4_k_m.gguf"
+        val filename = if (isAdvancedModel(modelName)) {
+            "qwen2.5-1.5b-instruct-q4_k_m.gguf"
         } else {
-            "qwen3.5-0.8b-q4.gguf"
+            "qwen2.5-0.5b-instruct-q4_k_m.gguf"
         }
         return File(modelsDir, filename)
     }
@@ -55,8 +58,11 @@ class AiCoachEngine(private val context: Context) {
     }
 
     fun startBackgroundDownload(modelName: String, url: String): Long {
-        val is2B = modelName.contains("2B", ignoreCase = true)
-        val filename = if (is2B) "qwen3.5-2b-q4_k_m.gguf" else "qwen3.5-0.8b-q4.gguf"
+        val filename = if (isAdvancedModel(modelName)) {
+            "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+        } else {
+            "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+        }
 
         val modelsDir = File(context.filesDir, "models")
         if (!modelsDir.exists()) modelsDir.mkdirs()

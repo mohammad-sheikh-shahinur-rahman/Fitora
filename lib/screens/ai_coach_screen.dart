@@ -451,23 +451,23 @@ class _ModelManagerSheetState extends State<_ModelManagerSheet> {
           ),
           const SizedBox(height: 16),
 
-          // Option 1: Qwen3.5-0.8B
+          // Option 1: Qwen2.5-0.5B
           _buildModelCard(
             gc,
             title: t.aiCoachModelLightTitle,
             subtitle: t.aiCoachModelLightSubtitle,
-            modelKey: 'Qwen3.5-0.8B',
-            selected: selected == 'Qwen3.5-0.8B',
+            modelKey: 'Qwen2.5-0.5B',
+            selected: selected == 'Qwen2.5-0.5B',
           ),
           const SizedBox(height: 10),
 
-          // Option 2: Qwen3.5-2B
+          // Option 2: Qwen2.5-1.5B
           _buildModelCard(
             gc,
             title: t.aiCoachModelAdvTitle,
             subtitle: t.aiCoachModelAdvSubtitle,
-            modelKey: 'Qwen3.5-2B',
-            selected: selected == 'Qwen3.5-2B',
+            modelKey: 'Qwen2.5-1.5B',
+            selected: selected == 'Qwen2.5-1.5B',
           ),
           const SizedBox(height: 20),
 

@@ -1,26 +1,50 @@
-# Fitora Release Notes — v2.5.0 (Build 16)
+# Fitora Release Notes — v1.0.1 (Build 2)
 
 **Product:** Fitora — *Fitness tracking, refined.*  
 **Publisher:** IT Amadersomaj Inc.  
-**Category:** Health & Fitness  
-**Application ID / Package:** `com.itamadersomajinc.fitora`
+**Package:** `com.itamadersomajinc.fitora`  
+**License:** GPL-3.0 with Additional Terms
 
 ## Summary
 
-This release introduces **Fitora**, a minimal, version-controlled rebranding of the existing offline-first Android / Flutter fitness tracking application. All existing training, progress, nutrition, widget, and Wear OS features—along with offline/local storage and zero mandatory network dependencies—are preserved intact.
+Fitora is a free, 100% offline AI fitness coach and workout tracker for Android. This release packs the on-device GGUF coach, interactive body map, 470+ exercises, nutrition tracking, Wear OS support, self-hosting, and full Bangla localization into a polished, privacy-first app.
 
-## Rebranding Changes
+## Highlights
 
-- **App Identity & Display Name:** Updated display name from `GymMane` to `Fitora` across Android manifests, launcher aliases, shortcuts, Wear OS tiles, home screen widgets, web manifest, and in-app screens.
-- **Package & Application ID:** Migrated Android `applicationId`, `namespace`, and Kotlin package from `com.gymmane.app` to `com.itamadersomajinc.fitora`.
-- **Launcher Icon & Variants:** Designed and generated the Fitora geometric `"F"` monogram icon across all Android mipmap densities, adaptive foreground/monochrome layers, notification status icon (`ic_stat_fitora`), web icons, and all 11 selectable in-app icon variants.
-- **Splash Screen:** Configured light (`#F7F3EE`) and dark (`#0E0D0C`) Android launch backgrounds with the Fitora splash logo (`launch_background.xml`, `values-v31/styles.xml`) and updated the web loader splash.
-- **Theme Brand Tokens:** Refined `GymColors` (`lib/theme/app_colors.dart`) and Android live-notification colors (`values/live.xml`, `values-night/live.xml`) with Fitora's Obsidian & Warm Copper/Amber tokens while maintaining WCAG AAA/AA contrast.
-- **Settings / About & Attribution:** Updated the About screen (`lib/screens/about_screen.dart`) with Fitora branding, tagline (*"Fitness tracking, refined."*), publisher **IT Amadersomaj Inc.**, and the GPL-3.0 Section 7(b) attribution (*"Based on GymMane by InlitX"*).
-- **Flutter & Localization:** Renamed Dart package to `fitora` (`pubspec.yaml`, `FitoraApp`), updated exports/PDFs/share cards to Fitora naming, and refreshed all 22 localization ARB files while keeping external `GymMane Scanner` references accurate.
-- **Metadata, README & Build Artifacts:** Updated `README.md`, Fastlane store metadata (`fastlane/metadata/android/en-US/`), CI workflows (`.github/workflows/build-apk.yml`, `build-ios.yml`), and Fitora-named release artifacts (`Fitora-*.apk`, `Fitora-release.aab`).
+- **On-device AI Coach** — quantized GGUF models (`Qwen2.5-0.5B` for 4GB RAM devices, `Qwen2.5-1.5B` for 6GB+ RAM devices) running locally through `llama.cpp`; no cloud, no API keys.
+- **Workout logging** — interactive body heatmap, 470+ exercises, warm-up/drop/failure/rest-pause/cluster sets, RPE/RIR, supersets, smart rest timer with live notification controls.
+- **Analytics** — strength curves, estimated 1RM, activity heatmap, muscle recovery map, body measurements and progress photos.
+- **Nutrition** — meals, macros, fasting & Ramadan mode, food library, supplement streaks, AI-assisted food entry.
+- **Localization** — full Bangla (বাংলা) and English AI, 22 app locales, translated exercise catalogs.
+- **Data ownership** — local storage, CSV/PDF/ZIP export, imports from Hevy, Strong, StrongLifts, Liftosaur, FitNotes, JEFIT, Garmin and more.
+- **Extras** — Wear OS companion, home screen widgets, quick tiles, NFC gym pass, and an optional self-hosted sync server.
+
+## What's new / fixed in v1.0.1
+
+- **Accurate AI model names & files** — aligned model identifiers, download URLs, and stored GGUF filenames to the actual `Qwen2.5-0.5B` and `Qwen2.5-1.5B` models shown in the UI. Recommended model now switches at 5.5 GB RAM in both Dart and Kotlin.
+- **JEFIT import timezone fix** — session start timestamps that cross midnight when converted from UTC to local time (e.g. UTC+6) no longer lose the start time and duration.
+- **AI Coach localization** — all AI Coach and model manager strings moved to the ARB localization catalog with full Bangla translations.
+- **Complete localization catalogs** — filled the remaining 71 missing entries across all 20+ locales (Bangla translated; others with explicit English fallback) and regenerated delegates. `flutter gen-l10n` reports no untranslated messages.
+- **Analyzer cleanup** — normalized quote style in the generated Bangla exercise catalog; `flutter analyze` reports zero issues.
+- **CI, release & docs** — added auto-release workflow with `SHA256SUMS.txt`, Dependabot config, landing page workflow, architecture/AI model docs, Bangla README, changelog, and refreshed repository metadata.
 
 ## Compatibility & Data Preservation
 
-- Local `SharedPreferences` storage keys (`gymmane_v1`, `gm_*`), media directories, ZIP backup schemas, AI meal/food JSON schemas, and NFC tag compatibility (`fitora://today` and legacy `gymmane://today`) remain preserved.
-- Note: Because the Android `applicationId` changed to `com.itamadersomajinc.fitora`, Android treats Fitora as a distinct app package from `com.gymmane.app`. Existing users migrating from GymMane can export a ZIP backup from GymMane and restore it in Fitora.
+- Local storage keys (`gymmane_v1`, `gm_*`), media directories, ZIP backup schemas, AI meal/food JSON schemas, and NFC tag compatibility (`fitora://today` and legacy `gymmane://today`) remain preserved.
+- Users upgrading from v1.0.0 will need to re-download the AI model once because model filenames were corrected to match the actual GGUF files.
+- Because the Android `applicationId` changed from `com.gymmane.app` to `com.itamadersomajinc.fitora`, Android treats Fitora as a distinct app package from GymMane. Export a ZIP backup from GymMane and restore it in Fitora to migrate.
+
+## Install
+
+Download the APK for your device ABI from the GitHub Release:
+
+- `Fitora-arm64-v8a.apk` — most modern phones
+- `Fitora-armeabi-v7a.apk` — older 32-bit devices
+- `Fitora-x86_64.apk` — emulators / x86 devices
+- `SHA256SUMS.txt` — checksums for verification
+
+## Quality
+
+- 1277 Flutter tests passing (3 skipped)
+- 14 server tests passing
+- `flutter analyze`: no issues

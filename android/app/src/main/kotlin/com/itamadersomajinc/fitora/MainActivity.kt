@@ -203,11 +203,11 @@ class MainActivity : FlutterActivity() {
                     result.success(modelsDir.absolutePath)
                 }
                 "checkModelAvailable" -> {
-                    val name = call.argument<String>("model") ?: "Qwen3.5-0.8B"
+                    val name = call.argument<String>("model") ?: "Qwen2.5-0.5B"
                     result.success(aiEngine.isModelAvailable(name))
                 }
                 "startBackgroundDownload" -> {
-                    val modelName = call.argument<String>("model") ?: "Qwen3.5-0.8B"
+                    val modelName = call.argument<String>("model") ?: "Qwen2.5-0.5B"
                     val url = call.argument<String>("url") ?: ""
                     val downloadId = aiEngine.startBackgroundDownload(modelName, url)
                     result.success(downloadId)
