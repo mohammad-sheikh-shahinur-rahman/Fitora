@@ -100,7 +100,7 @@ Fitora Project Architecture
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/mohammad-sheikh-shahinur-rahman/Fitora-Fitness-Tracking-Offline-AI-Fitness-Coach-Refined..git
+git clone https://github.com/mohammad-sheikh-shahinur-rahman/Fitora.git
 cd Fitora
 
 # 2. Fetch Flutter packages
