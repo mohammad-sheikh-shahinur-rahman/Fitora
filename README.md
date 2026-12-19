@@ -162,6 +162,8 @@ cd server && dart pub get && dart test
 
 ## 🗺️ Roadmap
 
+Track live progress and planned work on the [Fitora Roadmap project board](https://github.com/users/mohammad-sheikh-shahinur-rahman/projects/7).
+
 - [x] 100% offline local AI coach with on-device GGUF models
 - [x] Full Bangla localization for UI, exercises, and AI answers
 - [x] Wear OS companion, widgets, quick tiles, and NFC gym pass

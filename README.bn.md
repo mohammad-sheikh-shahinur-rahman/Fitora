@@ -128,6 +128,8 @@ cd server && dart pub get && dart test
 
 ## 🗺️ রোডম্যাপ
 
+সরাসরি অগ্রগতি ও পরিকল্পনা দেখুন [Fitora Roadmap প্রজেক্ট বোর্ডে](https://github.com/users/mohammad-sheikh-shahinur-rahman/projects/7)।
+
 - [x] ১০০% অফলাইন লোকাল এআই কোচ (GGUF)
 - [x] সম্পূর্ণ বাংলা লোকালাইজেশন
 - [x] Wear OS, উইজেট, কুইক টাইল ও NFC জিম পাস
