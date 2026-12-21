@@ -74,8 +74,8 @@ Developed & Published by **IT Amadersomaj Inc.**
 - Meals, macros, fasting & Ramadan mode, food library, supplement streaks, and AI-assisted food entry.
 
 ### 🌐 100% Localization & Multilingual Support
+- **Full 22-Locale Translations**: Every UI string, nutrition/Ramadan entry, and all 471 exercise names with step-by-step technique guides are translated across Bangla, Arabic, German, Spanish, Persian, French, Hindi, Indonesian, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Russian, Turkish, Ukrainian, Urdu, Vietnamese, Chinese (Simplified & Traditional), and English.
 - **1-Click Bangla (বাংলা) Localization**: Complete translation for every UI screen, 470+ exercise names, and step-by-step technique guides in clear, natural Bangla.
-- **20+ Global Locales**: English, Bangla, Spanish, German, French, Arabic, Hindi, Japanese, Italian, Portuguese, and more.
 
 ### 🔒 Complete Privacy & Data Ownership
 - **100% Offline Storage**: All training data is stored locally in device storage.
@@ -103,7 +103,7 @@ Fitora Project Architecture
 ├── Local AI Engine: Native Kotlin NDK + C++ llama.cpp GGUF runner (AiCoachEngine.kt)
 ├── IPC Channel: MethodChannel ('fitora/ai_coach') for token streaming
 ├── Background Downloader: Android System DownloadManager
-├── Localization: Flutter L10n (catalog_bn.dart, app_bn.arb)
+├── Localization: Flutter L10n (app_*.arb + catalog_*.dart for 22 locales)
 └── Native Platforms: Android (Kotlin), iOS (Swift), Wear OS
 ```
 
@@ -168,7 +168,7 @@ Track live progress and planned work on the [Fitora Roadmap project board](https
 - [x] Full Bangla localization for UI, exercises, and AI answers
 - [x] Wear OS companion, widgets, quick tiles, and NFC gym pass
 - [x] Self-hosted sync server and import/export tooling
-- [ ] Complete community translations for all 20+ locales
+- [x] Complete community translations for all 20+ locales
 - [ ] F-Droid and Play Store distribution polish
 - [ ] Expanded automated test coverage and accessibility audit
 

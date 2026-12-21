@@ -91,6 +91,6 @@ For a deeper tour, read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
   change goes in the commit message, not in the file.
 - Text the user can read **always** goes through `t.<key>` and an ARB entry —
   never a literal in a widget. A test enforces this.
-- Keep new user-facing strings in `lib/l10n/app_en.arb` and `app_bn.arb` at
-  minimum, then run `flutter gen-l10n`.
+- Add new user-facing strings to `lib/l10n/app_en.arb` and every locale file
+  so all 22 languages stay complete, then run `flutter gen-l10n`.
 - Run `flutter analyze` and `flutter test` before opening a pull request.

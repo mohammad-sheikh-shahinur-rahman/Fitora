@@ -45,14 +45,17 @@ void main() {
     expect(enKeys.difference(viKeys).difference(waiting), isEmpty);
   });
 
-  test('every factory exercise has Vietnamese steps and keeps English name', () {
+  test('every factory exercise has a Vietnamese name and steps', () {
     setAppLanguage('vi');
     addTearDown(() => setAppLanguage('en'));
     for (final e in kExercises) {
+      final expected = kExerciseNameVi[e.id];
+      expect(expected, isNotNull, reason: 'Missing name for ${e.id}');
+      expect(expected!.trim(), isNotEmpty, reason: 'Empty name for ${e.id}');
+      expect(t.catalogName(e.id, e.name), expected);
       if (!kExerciseStepsVi.containsKey(e.id)) continue;
       final steps = t.catalogSteps(e.id, e.steps);
       expect(steps.length, e.steps.length, reason: 'Step count mismatch for ${e.id}');
-      expect(t.catalogName(e.id, e.name), e.name);
     }
   });
 }

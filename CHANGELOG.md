@@ -2,6 +2,18 @@
 
 All notable changes to Fitora are documented in this file.
 
+## [Unreleased]
+
+### Changed
+- **Complete UI translations for all 22 locales** — every ARB key (including AI Coach, Ramadan, and supplement strings) is now translated across Arabic, Bangla, German, Spanish, Persian, French, Hindi, Indonesian, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Russian, Turkish, Ukrainian, Urdu, Vietnamese, Simplified Chinese, and Traditional Chinese.
+- **Complete exercise catalogs for all 22 locales** — added exercise name and step-by-step technique translations for all 471 exercises across every non-English locale and filled gaps in existing catalogs. `l10n.dart` now wires every locale's catalog.
+
+### Added
+- Test asserting every shipped language covers every exercise name and step count.
+
+### Fixed
+- Polished literal translations and corrected plural word order in supplement, Ramadan, scanner, and streak strings across locales.
+
 ## [1.0.1] — 2026-12-19
 
 ### Fixed

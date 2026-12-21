@@ -61,7 +61,7 @@ flowchart TB
 | `lib/widgets/` | Shared UI kit, charts, body map, timers, sheets, media pickers |
 | `lib/services/` | Storage, backup/import, PDF/CSV reports, alarms, voice, widgets, NFC, server transport, AI coach |
 | `lib/catalog/` | Exercise database, body-map SVG paths, programs, awards, merged IDs |
-| `lib/l10n/` | ARB files, generated `AppLocalizations`, Bengali/Spanish/Italian/Portuguese/Vietnamese/Chinese exercise catalogs |
+| `lib/l10n/` | ARB files, generated `AppLocalizations`, and exercise name/step catalogs for all 22 locales |
 | `lib/wear/` | Wear OS UI and sync bridge |
 | `packages/sync/` | Shared synchronization logic used by app and server |
 | `server/` | Self-hosted Dart server (state store, media store, phone sync, web pages) |
@@ -116,8 +116,8 @@ Import parsers normalize dates, units (kg/lb), and exercise names against the bu
 ## Localization
 
 - UI strings live in `lib/l10n/app_*.arb` and are compiled with `flutter gen-l10n`.
-- 22 locales are generated; Bangla has full translations including nutrition/Ramadan/supplement strings.
-- Exercise names and steps are translated through catalog maps (`catalog_bn.dart`, `catalog_es.dart`, …) with English fallback.
+- All 22 locales have complete UI translations, including AI Coach, nutrition/Ramadan, and supplement strings.
+- Exercise names and steps for all 471 exercises are translated in `lib/l10n/catalog_*.dart` and wired through `catalogName` / `catalogSteps` for every locale, with English fallback for unknown languages.
 
 ## Self-Hosted Server (Optional)
 

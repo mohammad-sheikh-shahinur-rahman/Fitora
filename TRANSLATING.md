@@ -1,4 +1,4 @@
-# Translating GymMane
+# Translating Fitora
 
 All the app's text lives in one file per language, inside
 [`lib/l10n`](lib/l10n). English is [`app_en.arb`](lib/l10n/app_en.arb) and the
@@ -40,20 +40,23 @@ If you're not sure about your code, open an issue and I'll help.
   words inside and use the forms your language needs (`one`, `few`, `many`,
   `other`…).
 - **Keep it short.** Most text sits on buttons and small cards on a phone.
-- **"GymMane" stays "GymMane".**
+- **Brand names stay as they are.** Keep "Fitora" and legacy "GymMane" references unchanged.
 - **Talk to the user informally**: "tú", not "usted"; "du", not "Sie".
 
 Dates, months and weekdays come from the phone, so there's nothing to
 translate there.
 
-## Exercise names (optional)
+## Exercise names and steps
 
-Exercise names and their steps are in a separate, much longer file, for
-example [`lib/l10n/catalog_es.dart`](lib/l10n/catalog_es.dart). Leave it for
-later: without it, the app just shows the English names. If you want to do it,
-open an issue first and I'll tell you how to hook it up.
+Every locale has a catalog file with the 471 exercise names and their
+step-by-step instructions, for example
+[`lib/l10n/catalog_es.dart`](lib/l10n/catalog_es.dart). Each file exports
+`kExerciseName<Locale>` and `kExerciseSteps<Locale>` keyed by exercise ID. To
+improve a translation, edit the text on the right of each pair and keep the
+exercise IDs on the left unchanged. New locales are wired up in
+[`lib/l10n/l10n.dart`](lib/l10n/l10n.dart).
 
 Not sure where a text shows up? Open an
-[issue](https://github.com/InlitX/GymMane/issues) with a screenshot.
+[issue](https://github.com/mohammad-sheikh-shahinur-rahman/Fitora/issues) with a screenshot.
 
 Translations are shared under the project's [GPL-3.0 license](LICENSE).

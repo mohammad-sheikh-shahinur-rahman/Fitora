@@ -468,6 +468,8 @@ const Map<String, String> kExerciseNamePt = {
   'handgrip': 'Handgrip',
   'cable-rear-delt-row': 'Remada posterior na polia',
   'bayesian-cable-curl': 'Rosca bayesiana na polia',
+  'landmine-rotation': 'Rotação de minas terrestres',
+  'incline-hammer-curl': 'Onda de martelo inclinada',
 };
 
 const Map<String, List<String>> kExerciseStepsPt = {
@@ -3701,5 +3703,19 @@ const Map<String, List<String>> kExerciseStepsPt = {
     'Sem mexer o cotovelo, suba a pegada em direção ao ombro.',
     'Contraia o bíceps no alto.',
     'Desça devagar até o braço ficar estendido e atrás do corpo de novo, e troque de braço.',
+  ],
+  'landmine-rotation': [
+    'Prenda uma extremidade de uma barra em um suporte de minas terrestres ou em um canto e fique de frente para ela, com os pés afastados na largura dos ombros.',
+    'Segure a extremidade livre com as duas mãos na frente do rosto, os braços quase retos.',
+    'Vire o tronco e os quadris para abaixar a barra em um arco até o quadril.',
+    'Balance-o de volta pelo meio e desça até o outro quadril.',
+    'Mantenha os braços longos e deixe a rotação vir do tronco, não dos braços.',
+  ],
+  'incline-hammer-curl': [
+    'Coloque um banco em cerca de 45 graus e sente-se nele com um haltere em cada mão.',
+    'Deixe os braços pendurados para baixo, com as palmas voltadas uma para a outra.',
+    'Enrole os halteres com os polegares apontando para cima, mantendo os cotovelos imóveis.',
+    'Aperte a parte superior sem deixar os cotovelos avançarem.',
+    'Abaixe os pesos lentamente até que seus braços estejam totalmente retos.',
   ],
 };

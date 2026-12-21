@@ -58,6 +58,21 @@ void main() {
     expect(fit.personalRecords, isA<List<PersonalRecord>>());
   });
 
+  test('every shipped language translates every exercise name and step', () {
+    for (final code in appLanguages.where((c) => c != 'en')) {
+      setAppLanguage(code);
+      for (final e in kExercises) {
+        final name = t.catalogName(e.id, '');
+        expect(name.trim(), isNotEmpty, reason: 'missing name for $code ${e.id}');
+        final steps = t.catalogSteps(e.id, const []);
+        expect(steps.length, e.steps.length, reason: 'step count mismatch for $code ${e.id}');
+        for (final step in steps) {
+          expect(step.trim(), isNotEmpty, reason: 'empty step for $code ${e.id}');
+        }
+      }
+    }
+  });
+
   test('an unknown language falls back to English instead of crashing', () {
     setAppLanguage('xx');
     expect(appLanguage, 'en');

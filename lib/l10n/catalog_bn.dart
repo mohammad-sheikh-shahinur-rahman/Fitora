@@ -469,6 +469,7 @@ const Map<String, String> kExerciseNameBn = {
   'cable-rear-delt-row': 'কেবল Rear Delt রো',
   'bayesian-cable-curl': 'Bayesian কেবল কার্ল',
   'landmine-rotation': 'Landmine Rotation',
+  'yuris-shoulder-band-warmup': 'ইউরির শোল্ডার ব্যান্ড ওয়ার্মআপ',
   'incline-hammer-curl': 'ইনক্লাইন Hammer কার্ল',
 };
 
@@ -943,4 +944,11 @@ const Map<String, List<String>> kExerciseStepsBn = {
   'bayesian-cable-curl': ['Set the pulley at the lowest position and attach a single handle.', 'Stand with your back to the machine and take a step forward, holding the handle with your arm straight and slightly behind your body.', 'Keep your elbow still and curl the handle up towards your shoulder.', 'উপরে বাইসেপ পেশি শক্ত করে ধরে ১ সেকেন্ড পজ দিন।', 'Slowly lower the handle until your arm is straight and behind you again, then switch arms.'],
   'landmine-rotation': ['Wedge one end of a barbell into a landmine holder or a corner and face it, feet shoulder width apart.', 'Hold the free end with both hands in front of your face, arms almost straight.', 'Turn your torso and hips to bring the bar down in an arc to one hip.', 'Swing it back up through the middle and down to the other hip.', 'Keep your arms long and let the turn come from your trunk, not your arms.'],
   'incline-hammer-curl': ['Set a bench to about 45 degrees and sit back against it with a dumbbell in each hand.', 'দুই হাত সোজা নিচের দিকে ঝুলিয়ে রাখুন, কনুই সামান্য ভাজ রাখুন।', 'Curl the dumbbells up with your thumbs pointing up, keeping your elbows still.', 'Squeeze at the top without letting your elbows drift forward.', 'Lower the weights slowly until your arms are fully straight.'],
+  'yuris-shoulder-band-warmup': [
+    'আপনার বাহু সোজা এবং আপনার কাঁধের চেয়ে আপনার হাত চওড়া করে একটি হালকা ব্যান্ড ওভারহেড ধরে রাখুন।',
+    'ব্যান্ডটিকে আলাদা করে টেনে আনুন এবং আপনার বাহুগুলি আপনার পিছনে এবং নীচে নিয়ে যান যতক্ষণ না তারা আপনার নিতম্বে পৌঁছায়।',
+    'আপনার কনুই লক রেখে ব্যান্ডটিকে একই পথ ধরে উপরের দিকে ফিরিয়ে আনুন।',
+    'আপনার কাঁধ চিমটি হলে আপনার গ্রিপ প্রশস্ত করুন এবং আন্দোলন সহজ হওয়ার সাথে সাথে এটিকে সংকুচিত করুন।',
+    'সেশন শুরু করার আগে পুরো সিকোয়েন্সের মাধ্যমে কাজ করুন।',
+  ],
 };

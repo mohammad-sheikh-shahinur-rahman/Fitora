@@ -6,12 +6,27 @@ import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
 
 import 'app_localizations.dart';
+import 'catalog_ar.dart';
 import 'catalog_bn.dart';
+import 'catalog_de.dart';
 import 'catalog_es.dart';
+import 'catalog_fa.dart';
+import 'catalog_fr.dart';
+import 'catalog_hi.dart';
+import 'catalog_id.dart';
 import 'catalog_it.dart';
+import 'catalog_ja.dart';
+import 'catalog_ko.dart';
+import 'catalog_nl.dart';
+import 'catalog_pl.dart';
 import 'catalog_pt.dart';
+import 'catalog_ru.dart';
+import 'catalog_tr.dart';
+import 'catalog_uk.dart';
+import 'catalog_ur.dart';
 import 'catalog_vi.dart';
 import 'catalog_zh.dart';
+import 'catalog_zh_hant.dart';
 
 export 'app_localizations.dart';
 
@@ -38,19 +53,50 @@ String groupedInt(int n) {
 }
 
 const Map<String, Map<String, String>> _catalogNames = {
+  'ar': kExerciseNameAr,
   'bn': kExerciseNameBn,
+  'de': kExerciseNameDe,
   'es': kExerciseNameEs,
+  'fa': kExerciseNameFa,
+  'fr': kExerciseNameFr,
+  'hi': kExerciseNameHi,
+  'id': kExerciseNameId,
   'it': kExerciseNameIt,
+  'ja': kExerciseNameJa,
+  'ko': kExerciseNameKo,
+  'nl': kExerciseNameNl,
+  'pl': kExerciseNamePl,
   'pt': kExerciseNamePt,
+  'ru': kExerciseNameRu,
+  'tr': kExerciseNameTr,
+  'uk': kExerciseNameUk,
+  'ur': kExerciseNameUr,
+  'vi': kExerciseNameVi,
   'zh': kExerciseNameZh,
+  'zh_Hant': kExerciseNameZhHant,
 };
 const Map<String, Map<String, List<String>>> _catalogSteps = {
+  'ar': kExerciseStepsAr,
   'bn': kExerciseStepsBn,
+  'de': kExerciseStepsDe,
   'es': kExerciseStepsEs,
+  'fa': kExerciseStepsFa,
+  'fr': kExerciseStepsFr,
+  'hi': kExerciseStepsHi,
+  'id': kExerciseStepsId,
   'it': kExerciseStepsIt,
+  'ja': kExerciseStepsJa,
+  'ko': kExerciseStepsKo,
+  'nl': kExerciseStepsNl,
+  'pl': kExerciseStepsPl,
   'pt': kExerciseStepsPt,
+  'ru': kExerciseStepsRu,
+  'tr': kExerciseStepsTr,
+  'uk': kExerciseStepsUk,
+  'ur': kExerciseStepsUr,
   'vi': kExerciseStepsVi,
   'zh': kExerciseStepsZh,
+  'zh_Hant': kExerciseStepsZhHant,
 };
 
 String appLanguage = 'en';
